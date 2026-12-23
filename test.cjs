@@ -1,0 +1,65 @@
+const assert=require("node:assert/strict");
+const test=require("node:test");
+const {scan,probe}=require("./sync.cjs");
+const ports=require("./sources.json");
+const port=ports.find(p=>p.id==="alien-shooter");
+const root="https://github.com/"+port.repo;
+const file="alien_shooter-nx-v1.1.zip";
+const asset={name:file,state:"uploaded",browser_download_url:root+"/releases/download/v1.1/"+file};
+const release={tag_name:"v1.1",published_at:"2025-01-01",draft:false,assets:[asset],html_url:root+"/releases/tag/v1.1"};
+const good=()=>new Response(null,{headers:{"content-type":"application/zip","content-length":"200"}});
+function fake(r=release,head=good){
+  return async(url,opts)=>opts.method==="HEAD"?head(url,opts):Response.json([r]);
+}
+test("163 distinct sources",()=>{
+  assert.equal(new Set(ports.map(p=>p.id)).size,ports.length);
+  assert.ok(ports.every(p=>/^[\w.-]+\/[\w.-]+$/.test(p.repo)));
+});
+test("valid update persists between runs",async()=>{
+  const first=await scan([port],null,fake());
+  assert.equal(first.entries[port.id].version,"v1.1");
+  const next=await scan([port],first,fake());
+  assert.equal(next.report.updated,0);
+  assert.deepEqual(next.entries,first.entries);
+});
+for(const [name,fields] of Object.entries({
+  "Switch 2 release":{body:"For Nintendo Switch 2 only"},
+  "Switch 2 label":{assets:[{...asset,label:"Switch 2"}]},
+  "ambiguous":{assets:[asset,asset]},
+  "wrong author":{assets:[{...asset,browser_download_url:asset.browser_download_url.replace(port.repo,"fake/project")}]},
+  "preview":{prerelease:true},"draft":{draft:true},"downgrade":{tag_name:"v0.9"},
+  "generic filename":{assets:[{...asset,name:"game.zip"}]}
+}))test(name,async()=>assert.deepEqual((await scan([port],null,fake({...release,...fields}))).entries,{}));
+test("removed download cannot replace link",async()=>{
+  const data=await scan([port],null,fake(release,()=>new Response(null,{status:404})));
+  assert.equal(data.status[port.id].health,"removed");
+  assert.equal(data.report.updated,0);
+});
+test("reject disguised HTML and external redirects",async()=>{
+  assert.equal(await probe(root,async()=>new Response("html")),"unknown");
+  assert.equal(await probe(root,async()=>Response.redirect("https://example.com")),"unknown");
+});
+test("outage preserves previous version; global failure stops publication",async()=>{
+  const old=await scan([port],null,fake());
+  const offline=async()=>{throw Error("offline")};
+  await assert.rejects(scan([port],old,offline),/All sources/);
+  const result=await scan([port,ports[0]],old,(u,o)=>u.includes(port.repo)?offline():fake()(u,o));
+  assert.deepEqual(result.entries,old.entries);
+  assert.equal(result.report.failed,1);
+});
+test("required companion package missing",async()=>{
+  const data=await scan([{...port,setupAsset:"setup.exe"}],null,fake());
+  assert.equal(data.report.updated,0);
+});
+test("mutable latest tag cannot establish a newer version",async()=>{
+  const p=ports.find(p=>p.version==="latest");
+  const base="https://github.com/"+p.repo+"/releases/";
+  const r={...release,tag_name:"latest",html_url:base+"tag/latest",assets:[
+    {...asset,name:p.asset,browser_download_url:base+"download/latest/"+p.asset}]};
+  assert.equal((await scan([p],null,fake(r))).report.updated,0);
+});
+test("plain archive with no platform evidence is held",async()=>{
+  const p={...port,asset:"game.zip"};
+  const r={...release,assets:[{...asset,name:p.asset,browser_download_url:asset.browser_download_url.replace(file,p.asset)}]};
+  assert.equal((await scan([p],null,fake(r))).report.updated,0);
+});

@@ -1,0 +1,1264 @@
+[
+  {
+    "id": "ace-combat-6",
+    "repo": "Wivi2013/gracemeria-nx",
+    "version": "1.0.3",
+    "asset": "ac6-payload.zip"
+  },
+  {
+    "id": "alien-shooter",
+    "repo": "BanhMi93P/alien-shooter-nx",
+    "version": "v1.0",
+    "asset": "alien_shooter-nx-v1.0.zip"
+  },
+  {
+    "id": "ben-10",
+    "repo": "LaLemniscata/ben10-nx",
+    "version": "v1.1.4",
+    "asset": "Ben10-NX-Installer.zip"
+  },
+  {
+    "id": "counter-strike-source",
+    "repo": "NaGaa95/css_nx",
+    "version": "1.0.3",
+    "asset": "css_nx.nro"
+  },
+  {
+    "id": "fear-2",
+    "repo": "ipungsx/fear2X360-Port-Switch",
+    "version": "v0.13.10",
+    "asset": "fear2v0.13.10.zip"
+  },
+  {
+    "id": "gta-san-andreas",
+    "repo": "Holymagi/CarlNX",
+    "version": "v0.7.0",
+    "asset": "CarlNX_v0.7.0_BETA.zip"
+  },
+  {
+    "id": "heroes-lore-zero",
+    "repo": "davidkalil10/Heroes-Lore-Zero-Recomp",
+    "version": "v1.0.19",
+    "asset": "heroes_lore_zero.nro"
+  },
+  {
+    "id": "heroes-lore-2",
+    "repo": "davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
+    "version": "v0.2.19",
+    "asset": "heroes_lore_2.nro"
+  },
+  {
+    "id": "heroes-lore-3",
+    "repo": "davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia",
+    "version": "v1.0.10",
+    "asset": "heroes_lore_3.nro"
+  },
+  {
+    "id": "heroes-lore-5",
+    "repo": "davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp",
+    "version": "v1.1.6",
+    "asset": "heroes_lore_5.nro"
+  },
+  {
+    "id": "injustice",
+    "repo": "FelipheStival/injustice-nx",
+    "version": "v0.0.5",
+    "asset": "injustice-nx-0.0.5.zip"
+  },
+  {
+    "id": "lost-planet-2",
+    "repo": "ramonDias07/LP2-nx",
+    "version": "v1.0.2",
+    "asset": "lp2-nx-v1.0.2.zip"
+  },
+  {
+    "id": "senran-kagura",
+    "repo": "roger719/EstivalRecomp",
+    "version": "v0.2-switch",
+    "asset": "sk_estival_versus.nro"
+  },
+  {
+    "id": "sonic-2006",
+    "repo": "ChanseyIsTheBest/MarathonRecomp-NX",
+    "version": "1.0.3",
+    "asset": "MarathonRecomp.nro"
+  },
+  {
+    "id": "splinter-cell-conviction",
+    "repo": "iqbalriz/splintercell_nx",
+    "version": "0.1.0",
+    "asset": "splintercell_nx_0.1.0.zip"
+  },
+  {
+    "id": "spongebob-plankton",
+    "repo": "iqbalriz/spongebob-nx",
+    "version": "v1.0.0",
+    "asset": "spongebob-nx.nro"
+  },
+  {
+    "id": "tenchu-z",
+    "repo": "ipungsx/tenchuZx360-Port-Switch",
+    "version": "v0.5.2-fix2",
+    "asset": "tenchu-nx-0.5.2-fix2.zip"
+  },
+  {
+    "id": "amazing-spider-man",
+    "repo": "daitama/re_tasm-nx",
+    "version": "v1.0.0",
+    "asset": "re_tasm-nx.nro"
+  },
+  {
+    "id": "the-evil-within",
+    "repo": "BanhMi93P/evil_within-nx",
+    "version": "v1.0.0",
+    "asset": "evil_within-nx-v1.0.0.zip"
+  },
+  {
+    "id": "diablo",
+    "repo": "diasurgical/DevilutionX",
+    "version": "1.5.5",
+    "asset": "devilutionx-switch.nro"
+  },
+  {
+    "id": "doom-3",
+    "repo": "fgsfdsfgs/dhewm3",
+    "version": "v0.1.0_nx",
+    "asset": "dhewm3nx_v010.zip"
+  },
+  {
+    "id": "quake-3",
+    "repo": "fgsfdsfgs/ioq3",
+    "version": "v0.3.0-nx",
+    "asset": "ioquake3nx_v030.zip"
+  },
+  {
+    "id": "openttd",
+    "repo": "rsn8887/openttd",
+    "version": "v1.07-switch",
+    "asset": "openttd_1.07_switch.zip"
+  },
+  {
+    "id": "tomb-raider",
+    "repo": "XProger/OpenLara",
+    "version": "latest",
+    "asset": "OpenLara_switch.zip"
+  },
+  {
+    "id": "sonic-robo-blast-2",
+    "repo": "P-AS/srb2-switch",
+    "version": "v2.2.13",
+    "asset": "srb2switch22_2.2.13.full.zip"
+  },
+  {
+    "id": "flatout-2",
+    "repo": "antoxa2584x/flatout2-sw",
+    "version": "v0.2.1",
+    "asset": "fo2x.zip"
+  },
+  {
+    "id": "nfs-underground-2",
+    "repo": "antoxa2584x/nfsu2-sw",
+    "version": "v0.6.0",
+    "asset": "nfsu2x.zip"
+  },
+  {
+    "id": "mario-kart-ds",
+    "repo": "xflipperkast/MKDS_RE_NX",
+    "version": "v1.0.3",
+    "asset": "MKDS_RE_NX-v1.0.3.nro"
+  },
+  {
+    "id": "zelda-phantom-hourglass",
+    "repo": "Eladerino/phantom-tracks-nx",
+    "version": "v0.2.0",
+    "asset": "ph-recomp.nro"
+  },
+  {
+    "id": "zelda-ocarina-of-time",
+    "repo": "timschneeb/Shipwright-Switch",
+    "version": "9.3.3-nx1",
+    "asset": "soh-nx.zip"
+  },
+  {
+    "id": "super-mario-3d-land",
+    "repo": "Thorhax/sm3dl-nx",
+    "version": "v1.0.1",
+    "asset": "SM3DL-nx-Installer-win-x64.zip"
+  },
+  {
+    "id": "f-zero-gx",
+    "repo": "Thaolia/FZeroGX-nx",
+    "version": "v0.1.0-rc1",
+    "asset": "FZeroGX-nx_v0.1.0-rc1_usa.zip"
+  },
+  {
+    "id": "space-station-silicon-valley",
+    "repo": "Hellsing/sssv-nx",
+    "version": "v1.1.0",
+    "asset": "sssv-nx.nro"
+  },
+  {
+    "id": "dark-wwe-smackdown-here-comes-the-pain",
+    "repo": "youlaX/hctp-nx",
+    "version": "Instalador web",
+    "asset": "",
+    "projectUrl": "https://github.com/youlaX/hctp-nx",
+    "monitorOnly": true,
+    "downloadUrl": ""
+  },
+  {
+    "id": "dark-dragon-ball-z-burst-limit",
+    "repo": "alexyt2021es/DBZBL-NX",
+    "version": "1.0",
+    "asset": "DBZBL-NX-1.0.zip",
+    "projectUrl": "https://gitlab.com/alexyt2021es/DBZBL-NX",
+    "downloadUrl": "https://gitlab.com/api/v4/projects/alexyt2021es%2FDBZBL-NX/packages/generic/dbzbl-nx/1.0/DBZBL-NX-1.0.zip"
+  },
+  {
+    "id": "dark-gravity-defied",
+    "repo": "The1Day/gravity-defied-nx",
+    "version": "v0.1.0",
+    "asset": "gravity-defied-nx.nro",
+    "projectUrl": "https://github.com/The1Day/gravity-defied-nx",
+    "downloadUrl": "https://github.com/The1Day/gravity-defied-nx/releases/download/v0.1.0/gravity-defied-nx.nro"
+  },
+  {
+    "id": "dark-driver-san-francisco",
+    "repo": "YottaImoto/DRVSF-NX",
+    "version": "v1.0.0",
+    "asset": "DRVSF-NX-1.0.0.zip",
+    "projectUrl": "https://github.com/YottaImoto/DRVSF-NX",
+    "downloadUrl": "https://github.com/YottaImoto/DRVSF-NX/releases/download/v1.0.0/DRVSF-NX-1.0.0.zip"
+  },
+  {
+    "id": "dark-mega-man-w",
+    "repo": "Vroccolli/mega-man-w-switch-homebrew",
+    "version": "v0.1.0",
+    "asset": "Mega-Man-W-Switch-Homebrew-v0.1.0-SD-card.zip",
+    "projectUrl": "https://github.com/Vroccolli/mega-man-w-switch-homebrew",
+    "downloadUrl": "https://github.com/Vroccolli/mega-man-w-switch-homebrew/releases/download/v0.1.0/Mega-Man-W-Switch-Homebrew-v0.1.0-SD-card.zip"
+  },
+  {
+    "id": "dark-road-rash-jailbreak",
+    "repo": "toxicUnicorn/roadrash-jailbreak-decomp",
+    "version": "v0.6.1-beta",
+    "asset": "RoadRashJailbreak-Switch-0.6.1-beta.zip",
+    "projectUrl": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp",
+    "downloadUrl": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp/releases/download/v0.6.1-beta/RoadRashJailbreak-Switch-0.6.1-beta.zip"
+  },
+  {
+    "id": "dark-devil-may-cry-4",
+    "repo": "jetstrike94/devilmc-nx",
+    "version": "v1.0",
+    "asset": "",
+    "projectUrl": "https://github.com/jetstrike94/devilmc-nx",
+    "monitorOnly": true,
+    "downloadUrl": ""
+  },
+  {
+    "id": "dark-ssx-on-tour",
+    "repo": "sBananz/SSXOnTourNX",
+    "version": "v0.9.0",
+    "asset": "ssxot.nro",
+    "projectUrl": "https://github.com/sBananz/SSXOnTourNX",
+    "downloadUrl": "https://github.com/sBananz/SSXOnTourNX/releases/download/v0.9.0/ssxot.nro"
+  },
+  {
+    "id": "dark-transformers-the-game",
+    "repo": "iqbalriz/transformers-nx",
+    "version": "v1.4.0",
+    "asset": "transformers-nx.nro",
+    "projectUrl": "https://github.com/iqbalriz/transformers-nx",
+    "downloadUrl": "https://github.com/iqbalriz/transformers-nx/releases/download/v1.4.0/transformers-nx.nro"
+  },
+  {
+    "id": "dark-wwe-all-stars",
+    "repo": "kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch",
+    "version": "v1.0.0",
+    "asset": "wwenx_1.0.0.zip",
+    "projectUrl": "https://github.com/kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch",
+    "downloadUrl": "https://github.com/kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch/releases/download/v1.0.0/wwenx_1.0.0.zip"
+  },
+  {
+    "id": "dark-burnout-revenge",
+    "repo": "JediSolar1/burnout-nx",
+    "version": "release-0.1.1",
+    "asset": "burnout-nx.nro",
+    "projectUrl": "https://github.com/JediSolar1/burnout-nx",
+    "downloadUrl": "https://github.com/JediSolar1/burnout-nx/releases/download/release-0.1.1/burnout-nx.nro"
+  },
+  {
+    "id": "dark-bully-anniversary-edition",
+    "repo": "wiredlainn/Bully-NX",
+    "version": "v1.0.1",
+    "asset": "Bully-NX-Continued-1.0.1.zip",
+    "projectUrl": "https://gitlab.com/wiredlainn/Bully-NX",
+    "downloadUrl": "https://gitlab.com/api/v4/projects/wiredlainn%2FBully-NX/packages/generic/bully-nx-continued/1.0.1/Bully-NX-Continued-1.0.1.zip"
+  },
+  {
+    "id": "dark-mega-man-x-dive-offline",
+    "repo": "NaGaa95/xdive_nx",
+    "version": "v1.0.1",
+    "asset": "xdive_nx.nro",
+    "projectUrl": "https://github.com/NaGaa95/xdive_nx",
+    "downloadUrl": "https://github.com/NaGaa95/xdive_nx/releases/download/v1.0.1/xdive_nx.nro"
+  },
+  {
+    "id": "dark-warhammer-40-000-space-marine",
+    "repo": "BanhMi93P/spacemarine-nx",
+    "version": "v1.0.1",
+    "asset": "spacemarine-nx-v1.0.1.zip",
+    "projectUrl": "https://github.com/BanhMi93P/spacemarine-nx",
+    "downloadUrl": "https://github.com/BanhMi93P/spacemarine-nx/releases/download/v1.0.1/spacemarine-nx-v1.0.1.zip"
+  },
+  {
+    "id": "dark-marvel-ultimate-alliance-2",
+    "repo": "FurryLilManChild/MUA2-nx",
+    "version": "MUA2-NX-0.5.0",
+    "asset": "",
+    "projectUrl": "https://github.com/FurryLilManChild/MUA2-nx",
+    "monitorOnly": true,
+    "downloadUrl": ""
+  },
+  {
+    "id": "dark-test-drive-unlimited",
+    "repo": "cellux1002/TDU-nx",
+    "version": "v0.2.1",
+    "asset": "tdu-nx.nro",
+    "projectUrl": "https://github.com/cellux1002/TDU-nx",
+    "downloadUrl": "https://github.com/cellux1002/TDU-nx/releases/download/v0.2.1/tdu-nx.nro"
+  },
+  {
+    "id": "dark-scarface-the-world-is-yours",
+    "repo": "VadimVF2312/scarface-nx",
+    "version": "v0.1.0",
+    "asset": "scarfacenx.nro",
+    "projectUrl": "https://github.com/VadimVF2312/scarface-nx",
+    "downloadUrl": "https://github.com/VadimVF2312/scarface-nx/releases/download/v0.1.0/scarfacenx.nro"
+  },
+  {
+    "id": "dark-mega-man-regeared-up",
+    "repo": "slashieeee/megamangg_nx",
+    "version": "v0.3.4",
+    "asset": "megamangg_nx.nro",
+    "projectUrl": "https://github.com/slashieeee/megamangg_nx",
+    "downloadUrl": "https://github.com/slashieeee/megamangg_nx/releases/download/v0.3.4/megamangg_nx.nro"
+  },
+  {
+    "id": "dark-pro-evolution-soccer-2013",
+    "repo": "Ibnuard/pes13_nx",
+    "version": "v0.4.2",
+    "asset": "FEXTendo-v0.4.2-sd.zip",
+    "projectUrl": "https://github.com/Ibnuard/pes13_nx",
+    "downloadUrl": "https://github.com/Ibnuard/pes13_nx/releases/download/v0.4.2/FEXTendo-v0.4.2-sd.zip"
+  },
+  {
+    "id": "dark-el-chavo-kart",
+    "repo": "FelipheStival/chaves-kart-nx",
+    "version": "0.0.4",
+    "asset": "chaves-kart-nx-0.0.4.zip",
+    "projectUrl": "https://github.com/FelipheStival/chaves-kart-nx",
+    "downloadUrl": "https://github.com/FelipheStival/chaves-kart-nx/releases/download/0.0.4/chaves-kart-nx-0.0.4.zip"
+  },
+  {
+    "id": "dark-phigros",
+    "repo": "ChanseyIsTheBest/phigros_nx",
+    "version": "1.0.3",
+    "asset": "phigros_nx.nro",
+    "projectUrl": "https://github.com/ChanseyIsTheBest/phigros_nx",
+    "downloadUrl": "https://github.com/ChanseyIsTheBest/phigros_nx/releases/download/1.0.3/phigros_nx.nro"
+  },
+  {
+    "id": "dark-halo-2",
+    "repo": "dukeflywalker/h2nx",
+    "version": "v1.1.0",
+    "asset": "h2nx-setup.exe",
+    "projectUrl": "https://github.com/dukeflywalker/h2nx",
+    "downloadUrl": "https://github.com/dukeflywalker/h2nx/releases/download/v1.1.0/h2nx-setup.exe"
+  },
+  {
+    "id": "dark-dragon-ball-z-infinite-world",
+    "repo": "alexyt2021es/DBZIW-NX",
+    "version": "1.2.1",
+    "asset": "DBZIW-NX-1.2.1.zip",
+    "projectUrl": "https://gitlab.com/alexyt2021es/DBZIW-NX",
+    "downloadUrl": "https://gitlab.com/-/project/90324405/uploads/4e8ea027c4042d3754483b7f0629ed65/DBZIW-NX-1.2.1.zip"
+  },
+  {
+    "id": "dark-the-sims",
+    "repo": "Reyanon/VitaSim-NX",
+    "version": "v1.3.1",
+    "asset": "VitaSimNX-v1.3.1.zip",
+    "projectUrl": "https://github.com/Reyanon/VitaSim-NX",
+    "downloadUrl": "https://github.com/Reyanon/VitaSim-NX/releases/download/v1.3.1/VitaSimNX-v1.3.1.zip"
+  },
+  {
+    "id": "dark-spider-man-edge-of-time",
+    "repo": "boraeskicioglu/edge_of_time_nx",
+    "version": "1.0.0",
+    "asset": "Spider-Man-Edge-of-Time-NX-v1.0.0-Switch.zip",
+    "projectUrl": "https://github.com/boraeskicioglu/edge_of_time_nx",
+    "downloadUrl": "https://github.com/boraeskicioglu/edge_of_time_nx/releases/download/1.0.0/Spider-Man-Edge-of-Time-NX-v1.0.0-Switch.zip"
+  },
+  {
+    "id": "dark-crash-bash",
+    "repo": "alexyt2021es/CrashBash-NX",
+    "version": "1.0",
+    "asset": "CrashBash-NX-1.0.zip",
+    "projectUrl": "https://gitlab.com/alexyt2021es/CrashBash-NX",
+    "downloadUrl": "https://gitlab.com/api/v4/projects/alexyt2021es%2FCrashBash-NX/packages/generic/crashbash-nx/1.0/CrashBash-NX-1.0.zip"
+  },
+  {
+    "id": "dark-project-gotham-racing-4",
+    "repo": "ChanseyIsTheBest/pgr4-nx",
+    "version": "v1.0.1",
+    "asset": "pgr4-nx.nro",
+    "projectUrl": "https://github.com/ChanseyIsTheBest/pgr4-nx",
+    "downloadUrl": "https://github.com/ChanseyIsTheBest/pgr4-nx/releases/download/v1.0.1/pgr4-nx.nro"
+  },
+  {
+    "id": "dark-quadropus-rampage",
+    "repo": "hazevauks/quadropusrampage_nx",
+    "version": "v0.1.0",
+    "asset": "quadropusrampage_nx-0.1.0.zip",
+    "projectUrl": "https://github.com/hazevauks/quadropusrampage_nx",
+    "downloadUrl": "https://github.com/hazevauks/quadropusrampage_nx/releases/download/v0.1.0/quadropusrampage_nx-0.1.0.zip"
+  },
+  {
+    "id": "dark-watch-dogs",
+    "repo": "BanhMi93P/watchdogs-nx",
+    "version": "v1.0.1",
+    "asset": "watchdogs-nx-v1.0.1.zip",
+    "projectUrl": "https://github.com/BanhMi93P/watchdogs-nx",
+    "downloadUrl": "https://github.com/BanhMi93P/watchdogs-nx/releases/download/v1.0.1/watchdogs-nx-v1.0.1.zip"
+  },
+  {
+    "id": "dark-world-of-demons",
+    "repo": "BanhMi93P/wod-nx",
+    "version": "v1.0",
+    "asset": "wod_nx-v1.0.zip",
+    "projectUrl": "https://github.com/BanhMi93P/wod-nx",
+    "downloadUrl": "https://github.com/BanhMi93P/wod-nx/releases/download/v1.0/wod_nx-v1.0.zip"
+  },
+  {
+    "id": "dark-gambonanza",
+    "repo": "lucarchives/Gambonanza-NX",
+    "version": "v1.1.6",
+    "asset": "Gambonanza-NX-1.1.6.zip",
+    "projectUrl": "https://github.com/lucarchives/Gambonanza-NX",
+    "downloadUrl": "https://github.com/lucarchives/Gambonanza-NX/releases/download/v1.1.6/Gambonanza-NX-1.1.6.zip"
+  },
+  {
+    "id": "dark-the-dishwasher-vampire-smile",
+    "repo": "youlaX/xna360-nx",
+    "version": "v0.1.0",
+    "asset": "dishwasher-nx.nro",
+    "projectUrl": "https://github.com/youlaX/xna360-nx",
+    "downloadUrl": "https://github.com/youlaX/xna360-nx/releases/download/v0.1.0/dishwasher-nx.nro"
+  },
+  {
+    "id": "dark-miside",
+    "repo": "BanhMi93P/miside-nx",
+    "version": "v1.0.1",
+    "asset": "miside_nx-v1.0.1.zip",
+    "projectUrl": "https://github.com/BanhMi93P/miside-nx",
+    "downloadUrl": "https://github.com/BanhMi93P/miside-nx/releases/download/v1.0.1/miside_nx-v1.0.1.zip"
+  },
+  {
+    "id": "dark-n",
+    "repo": "JediSolar1/N_PLUS-NX",
+    "version": "release-0.1.3",
+    "asset": "nplus-nx.nro",
+    "projectUrl": "https://github.com/JediSolar1/N_PLUS-NX",
+    "downloadUrl": "https://github.com/JediSolar1/N_PLUS-NX/releases/download/release-0.1.3/nplus-nx.nro"
+  },
+  {
+    "id": "dark-need-for-speed-most-wanted-2012",
+    "repo": "SantiBros/NFSMostWanted2012-Android-Switch",
+    "version": "v0.4.0",
+    "asset": "NFSMostWanted2012-0.4.0.zip",
+    "projectUrl": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch",
+    "downloadUrl": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.zip"
+  },
+  {
+    "id": "dark-castlevania-the-adventure-rebirth",
+    "repo": "sodasoba1/castlevania-rebirth-recomp-switch",
+    "version": "v0.2.0",
+    "asset": "CastlevaniaNX-0.2.0.zip",
+    "projectUrl": "https://github.com/sodasoba1/castlevania-rebirth-recomp-switch",
+    "downloadUrl": "https://github.com/sodasoba1/castlevania-rebirth-recomp-switch/releases/download/v0.2.0/CastlevaniaNX-0.2.0.zip"
+  },
+  {
+    "id": "dark-gran-turismo-4",
+    "repo": "MicleaChristian/GT4-revisited",
+    "version": "switch-specii-v1.2",
+    "asset": "gt4r.nro",
+    "projectUrl": "https://github.com/MicleaChristian/GT4-revisited",
+    "downloadUrl": "https://github.com/MicleaChristian/GT4-revisited/releases/download/switch-specii-v1.2/gt4r.nro"
+  },
+  {
+    "id": "dark-fuzion-frenzy",
+    "repo": "brendongl/fuzionfrenzy-nx",
+    "version": "v0.1.4",
+    "asset": "fuzionfrenzy-nx-builder-0.1.4-windows.zip",
+    "projectUrl": "https://github.com/brendongl/fuzionfrenzy-nx",
+    "downloadUrl": "https://github.com/brendongl/fuzionfrenzy-nx/releases/download/v0.1.4/fuzionfrenzy-nx-builder-0.1.4-windows.zip"
+  },
+  {
+    "id": "dark-metal-gear-solid-v-the-phantom-pain",
+    "repo": "davidwstt/mgsv-recomp",
+    "version": "Instalador web",
+    "asset": "",
+    "projectUrl": "https://github.com/davidwstt/mgsv-recomp",
+    "monitorOnly": true,
+    "downloadUrl": ""
+  },
+  {
+    "id": "dark-kung-fu-chaos",
+    "repo": "OutlastCode/Kung-Fu-Chaos-SwitchPort",
+    "version": "v0.6.3",
+    "asset": "kfc-switch-0.6.3-public-install.zip",
+    "projectUrl": "https://github.com/OutlastCode/Kung-Fu-Chaos-SwitchPort",
+    "downloadUrl": "https://github.com/OutlastCode/Kung-Fu-Chaos-SwitchPort/releases/download/v0.6.3/kfc-switch-0.6.3-public-install.zip"
+  },
+  {
+    "id": "dark-nfl-street-2",
+    "repo": "sBananz/nflstreet2",
+    "version": "v0.9.1",
+    "asset": "NFLS2NX.nro",
+    "projectUrl": "https://github.com/sBananz/nflstreet2",
+    "downloadUrl": "https://github.com/sBananz/nflstreet2/releases/download/v0.9.1/NFLS2NX.nro"
+  },
+  {
+    "id": "dark-lego-the-lord-of-the-rings",
+    "repo": "g-brrzzn/lego-lord-of-the-rings-nx",
+    "version": "v0.2.1",
+    "asset": "lotr-v0.2.1.zip",
+    "projectUrl": "https://github.com/g-brrzzn/lego-lord-of-the-rings-nx",
+    "downloadUrl": "https://github.com/g-brrzzn/lego-lord-of-the-rings-nx/releases/download/v0.2.1/lotr-v0.2.1.zip"
+  },
+  {
+    "id": "dark-crash-team-racing",
+    "repo": "alexyt2021es/CTR-NX",
+    "version": "1.1",
+    "asset": "CTR-NX-1.1.zip",
+    "projectUrl": "https://gitlab.com/alexyt2021es/CTR-NX",
+    "downloadUrl": "https://gitlab.com/api/v4/projects/alexyt2021es%2FCTR-NX/packages/generic/ctr-nx/1.1/CTR-NX-1.1.zip"
+  },
+  {
+    "id": "dark-prototype",
+    "repo": "lemasterxar5/blacklight_reswitch",
+    "version": "1.2.1",
+    "asset": "renut.nro",
+    "projectUrl": "https://github.com/lemasterxar5/blacklight_reswitch",
+    "downloadUrl": "https://github.com/lemasterxar5/blacklight_reswitch/releases/download/1.2.1/renut.nro"
+  },
+  {
+    "id": "dark-fifa-street",
+    "repo": "xsaja/street-nx",
+    "version": "v0.1.0",
+    "asset": "street.nro",
+    "projectUrl": "https://github.com/xsaja/street-nx",
+    "downloadUrl": "https://github.com/xsaja/street-nx/releases/download/v0.1.0/street.nro"
+  },
+  {
+    "id": "dark-yu-gi-oh-forbidden-memories",
+    "repo": "Hellsing/yugiohfmr-nx",
+    "version": "v0.3.1.2",
+    "asset": "yugiohfmr-nx-v0.3.1.2-switch.zip",
+    "projectUrl": "https://github.com/Hellsing/yugiohfmr-nx",
+    "downloadUrl": "https://github.com/Hellsing/yugiohfmr-nx/releases/download/v0.3.1.2/yugiohfmr-nx-v0.3.1.2-switch.zip"
+  },
+  {
+    "id": "dark-fallout-new-vegas",
+    "repo": "CypherNoodle/FNV-NX",
+    "version": "v1.3",
+    "asset": "FNV-NX-v1.3-installer-runtime.zip",
+    "projectUrl": "https://github.com/CypherNoodle/FNV-NX",
+    "downloadUrl": "https://github.com/CypherNoodle/FNV-NX/releases/download/v1.3/FNV-NX-v1.3-installer-runtime.zip"
+  },
+  {
+    "id": "dark-psi-ops-the-mindgate-conspiracy",
+    "repo": "ModSeS/Psi-Ops-Switch",
+    "version": "v0.1.0",
+    "asset": "PsiOps-Switch-v0.1.0.nro",
+    "projectUrl": "https://github.com/ModSeS/Psi-Ops-Switch",
+    "downloadUrl": "https://github.com/ModSeS/Psi-Ops-Switch/releases/download/v0.1.0/PsiOps-Switch-v0.1.0.nro"
+  },
+  {
+    "id": "dark-9dragons-cuu-long-tranh-ba",
+    "repo": "BanhMi93P/9dragons-nx",
+    "version": "v1.0.7",
+    "asset": "9dragons_nx_v1.0.7_base.zip",
+    "projectUrl": "https://github.com/BanhMi93P/9dragons-nx",
+    "additionalDownloads": [
+      {
+        "label": "Pacote principal de recursos",
+        "url": "https://github.com/BanhMi93P/9dragons-nx/releases/download/v1.0.7/9dragons_nx_v1.0.7_packs_core.zip"
+      },
+      {
+        "label": "Mapas, parte 1",
+        "url": "https://github.com/BanhMi93P/9dragons-nx/releases/download/v1.0.7/9dragons_nx_v1.0.7_packs_maps_part1.zip"
+      },
+      {
+        "label": "Mapas, parte 2",
+        "url": "https://github.com/BanhMi93P/9dragons-nx/releases/download/v1.0.7/9dragons_nx_v1.0.7_packs_maps_part2.zip"
+      }
+    ],
+    "downloadUrl": "https://github.com/BanhMi93P/9dragons-nx/releases/download/v1.0.7/9dragons_nx_v1.0.7_base.zip"
+  },
+  {
+    "id": "dark-gangstar-west-coast-hustle",
+    "repo": "iqbalriz/gangstarwch_nx",
+    "version": "0.1.0",
+    "asset": "gangstarwch_nx_0.1.0.zip",
+    "projectUrl": "https://github.com/iqbalriz/gangstarwch_nx",
+    "downloadUrl": "https://github.com/iqbalriz/gangstarwch_nx/releases/download/0.1.0/gangstarwch_nx_0.1.0.zip"
+  },
+  {
+    "id": "dark-diablo-hellfire",
+    "repo": "diasurgical/DevilutionX",
+    "version": "1.5.5",
+    "asset": "devilutionx-switch.nro",
+    "projectUrl": "https://github.com/diasurgical/DevilutionX",
+    "downloadUrl": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-switch.nro"
+  },
+  {
+    "id": "dark-kane-lynch-dead-men",
+    "repo": "iqbalriz/kanelynch-nx",
+    "version": "v1.0.1",
+    "asset": "kanelynch-nx.nro",
+    "projectUrl": "https://github.com/iqbalriz/kanelynch-nx",
+    "downloadUrl": "https://github.com/iqbalriz/kanelynch-nx/releases/download/v1.0.1/kanelynch-nx.nro"
+  },
+  {
+    "id": "dark-fallout-3",
+    "repo": "YottaImoto/F3NX",
+    "version": "v1.0.4",
+    "asset": "F3NX-1.0.4.zip",
+    "projectUrl": "https://github.com/YottaImoto/F3NX",
+    "downloadUrl": "https://github.com/YottaImoto/F3NX/releases/download/v1.0.4/F3NX-1.0.4.zip"
+  },
+  {
+    "id": "dark-fight-night-champion",
+    "repo": "berio23/FightingNX",
+    "version": "tools-2",
+    "asset": "FightingNX-tools-2.zip",
+    "projectUrl": "https://github.com/berio23/FightingNX",
+    "downloadUrl": "https://github.com/berio23/FightingNX/releases/download/tools-2/FightingNX-tools-2.zip"
+  },
+  {
+    "id": "dark-secret-of-evermore",
+    "repo": "Thorhax/SecretOfEvermore-NX",
+    "version": "v1.1.2",
+    "asset": "SecretOfEvermore-NX.zip",
+    "projectUrl": "https://github.com/Thorhax/SecretOfEvermore-NX",
+    "downloadUrl": "https://github.com/Thorhax/SecretOfEvermore-NX/releases/download/v1.1.2/SecretOfEvermore-NX.zip"
+  },
+  {
+    "id": "dark-barnyard",
+    "repo": "JohnJames29/Barnyard-NX",
+    "version": "v1.0.0",
+    "asset": "",
+    "projectUrl": "https://github.com/JohnJames29/Barnyard-NX",
+    "monitorOnly": true,
+    "downloadUrl": ""
+  },
+  {
+    "id": "dark-to-heart",
+    "repo": "760194962/toheart-nx",
+    "version": "nightly",
+    "asset": "toheart-nx.nro",
+    "projectUrl": "https://github.com/760194962/toheart-nx",
+    "monitorOnly": true,
+    "downloadUrl": "https://github.com/760194962/toheart-nx/releases/download/nightly/toheart-nx.nro"
+  },
+  {
+    "id": "dark-angry-birds-rio",
+    "repo": "aks796/abrio_nx",
+    "version": "1.0.0",
+    "asset": "abrio_nx.zip",
+    "projectUrl": "https://github.com/aks796/abrio_nx",
+    "downloadUrl": "https://github.com/aks796/abrio_nx/releases/download/1.0.0/abrio_nx.zip"
+  },
+  {
+    "id": "dark-angry-birds-seasons",
+    "repo": "aks796/abseasons_nx",
+    "version": "1.0.0",
+    "asset": "abseasons_nx.zip",
+    "projectUrl": "https://github.com/aks796/abseasons_nx",
+    "downloadUrl": "https://github.com/aks796/abseasons_nx/releases/download/1.0.0/abseasons_nx.zip"
+  },
+  {
+    "id": "dark-angry-birds-star-wars",
+    "repo": "aks796/abstarwars_nx",
+    "version": "1.0.0",
+    "asset": "abstarwars_nx.zip",
+    "projectUrl": "https://github.com/aks796/abstarwars_nx",
+    "downloadUrl": "https://github.com/aks796/abstarwars_nx/releases/download/1.0.0/abstarwars_nx.zip"
+  },
+  {
+    "id": "dark-rainbow-six-shadow-vanguard",
+    "repo": "mzy1996/rainbowsix_shadow_vanguard_nx",
+    "version": "v1.0.1",
+    "asset": "rainbowsix_shadow_vanguard_nx_sd_v1.0.1.zip",
+    "projectUrl": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx",
+    "downloadUrl": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx/releases/download/v1.0.1/rainbowsix_shadow_vanguard_nx_sd_v1.0.1.zip"
+  },
+  {
+    "id": "dark-colin-mcrae-rally-2-0",
+    "repo": "kenowall/ColinMcRaeRally2.0-SWITCH",
+    "version": "v1.0.0",
+    "asset": "ColinMcRaeRally2.0-SWITCH.zip",
+    "projectUrl": "https://github.com/kenowall/ColinMcRaeRally2.0-SWITCH",
+    "downloadUrl": "https://github.com/kenowall/ColinMcRaeRally2.0-SWITCH/releases/download/v1.0.0/ColinMcRaeRally2.0-SWITCH.zip"
+  },
+  {
+    "id": "dark-rainbow-six-vegas",
+    "repo": "ipungsx/TCRSVx360-Port-Switch",
+    "version": "0.1.4",
+    "asset": "r6v-nx-v0.1.4-switch.zip",
+    "projectUrl": "https://github.com/ipungsx/TCRSVx360-Port-Switch",
+    "downloadUrl": "https://github.com/ipungsx/TCRSVx360-Port-Switch/releases/download/0.1.4/r6v-nx-v0.1.4-switch.zip"
+  },
+  {
+    "id": "dark-rainbow-six-vegas-2",
+    "repo": "ipungsx/TCRSV2x360-Port-Switch",
+    "version": "v0.1.21",
+    "asset": "rsv2-nx-v0.1.21-release.1.zip",
+    "projectUrl": "https://github.com/ipungsx/TCRSV2x360-Port-Switch",
+    "downloadUrl": "https://github.com/ipungsx/TCRSV2x360-Port-Switch/releases/download/v0.1.21/rsv2-nx-v0.1.21-release.1.zip"
+  },
+  {
+    "id": "dark-prince-of-persia-the-sands-of-time",
+    "repo": "barelyagamer/rePOP-Switch",
+    "version": "v1.1",
+    "asset": "rePOP.nro",
+    "projectUrl": "https://github.com/barelyagamer/rePOP-Switch",
+    "downloadUrl": "https://github.com/barelyagamer/rePOP-Switch/releases/download/v1.1/rePOP.nro"
+  },
+  {
+    "id": "dark-magic-the-gathering-duels-of-the-planeswalkers-2015",
+    "repo": "IgnacioLeivaP/m15-nx",
+    "version": "v1.1.1",
+    "asset": "mtg15-nx-v1.1.1.zip",
+    "projectUrl": "https://github.com/IgnacioLeivaP/m15-nx",
+    "downloadUrl": "https://github.com/IgnacioLeivaP/m15-nx/releases/download/v1.1.1/mtg15-nx-v1.1.1.zip"
+  },
+  {
+    "id": "dark-magic-the-gathering-duels-of-the-planeswalkers-2014",
+    "repo": "IgnacioLeivaP/m14-nx",
+    "version": "v1.0.1",
+    "asset": "mtg14-nx-v1.0.1.zip",
+    "projectUrl": "https://github.com/IgnacioLeivaP/m14-nx",
+    "downloadUrl": "https://github.com/IgnacioLeivaP/m14-nx/releases/download/v1.0.1/mtg14-nx-v1.0.1.zip"
+  },
+  {
+    "id": "dark-the-elder-scrolls-iv-oblivion",
+    "repo": "nxoblivion/NXOblivion",
+    "version": "v0.1.23",
+    "asset": "NXOblivion-0.1.23-installer.zip",
+    "projectUrl": "https://github.com/nxoblivion/NXOblivion",
+    "downloadUrl": "https://github.com/nxoblivion/NXOblivion/releases/download/v0.1.23/NXOblivion-0.1.23-installer.zip"
+  },
+  {
+    "id": "dark-scooby-doo-night-of-100-frights",
+    "repo": "matthewperiut/night100",
+    "version": "v1.0",
+    "asset": "night100-switch-1.0.zip",
+    "projectUrl": "https://github.com/matthewperiut/night100",
+    "downloadUrl": "https://github.com/matthewperiut/night100/releases/download/v1.0/night100-switch-1.0.zip"
+  },
+  {
+    "id": "dark-final-fantasy-xiii-2",
+    "repo": "recomp-nx/fnxf_xiii-2",
+    "version": "1.0.2",
+    "asset": "fnxf_xiii-2.zip",
+    "projectUrl": "https://github.com/recomp-nx/fnxf_xiii-2",
+    "downloadUrl": "https://github.com/recomp-nx/fnxf_xiii-2/releases/download/1.0.2/fnxf_xiii-2.zip"
+  },
+  {
+    "id": "dark-madagascar-escape-2-africa",
+    "repo": "JohnJames29/ME2A-NX",
+    "version": "v1.0.2",
+    "asset": "ME2A-NX.v1.0.2.zip",
+    "projectUrl": "https://github.com/JohnJames29/ME2A-NX",
+    "setupAsset": "ME2A-NX-Packager.exe",
+    "downloadUrl": "https://github.com/JohnJames29/ME2A-NX/releases/download/v1.0.2/ME2A-NX.v1.0.2.zip"
+  },
+  {
+    "id": "dark-dark-souls-ii-scholar-of-the-first-sin",
+    "repo": "liartes/ds2-nx",
+    "version": "0.0.7",
+    "asset": "ds2-nx-0.0.7.zip",
+    "projectUrl": "https://github.com/liartes/ds2-nx",
+    "downloadUrl": "https://github.com/liartes/ds2-nx/releases/download/0.0.7/ds2-nx-0.0.7.zip"
+  },
+  {
+    "id": "dark-sonic-pocket-adventure",
+    "repo": "boraeskicioglu/sonic-pocket-redux-nx",
+    "version": "0.1.1",
+    "asset": "SonicPocketRedux-NX-v0.1.1.zip",
+    "projectUrl": "https://github.com/boraeskicioglu/sonic-pocket-redux-nx",
+    "downloadUrl": "https://github.com/boraeskicioglu/sonic-pocket-redux-nx/releases/download/0.1.1/SonicPocketRedux-NX-v0.1.1.zip"
+  },
+  {
+    "id": "dark-adventure-time-card-wars-kingdom",
+    "repo": "simplePsyduck/cwkingdom_nx",
+    "version": "v1.0",
+    "asset": "cwkingdom_nx.nro",
+    "projectUrl": "https://github.com/simplePsyduck/cwkingdom_nx",
+    "downloadUrl": "https://github.com/simplePsyduck/cwkingdom_nx/releases/download/v1.0/cwkingdom_nx.nro"
+  },
+  {
+    "id": "dark-project-gotham-racing-3",
+    "repo": "ChanseyIsTheBest/pgr3-nx",
+    "version": "v1.0.1",
+    "asset": "pgr3-nx.nro",
+    "projectUrl": "https://github.com/ChanseyIsTheBest/pgr3-nx",
+    "downloadUrl": "https://github.com/ChanseyIsTheBest/pgr3-nx/releases/download/v1.0.1/pgr3-nx.nro"
+  },
+  {
+    "id": "dark-lost-planet-3",
+    "repo": "ramonDias07/LP3-nx",
+    "version": "v0.5",
+    "asset": "lp3-nx-v0.5.zip",
+    "projectUrl": "https://github.com/ramonDias07/LP3-nx",
+    "setupAsset": "lp3-nx-installer-v0.4.zip",
+    "downloadUrl": "https://github.com/ramonDias07/LP3-nx/releases/download/v0.5/lp3-nx-v0.5.zip"
+  },
+  {
+    "id": "dark-dungeon-defenders",
+    "repo": "Zumoly/dungeon-defenders-nx",
+    "version": "v0.1.0",
+    "asset": "dungeon-defenders-nx-v0.1.0.zip",
+    "projectUrl": "https://github.com/Zumoly/dungeon-defenders-nx",
+    "downloadUrl": "https://github.com/Zumoly/dungeon-defenders-nx/releases/download/v0.1.0/dungeon-defenders-nx-v0.1.0.zip"
+  },
+  {
+    "id": "dark-n-o-v-a-near-orbit-vanguard-alliance",
+    "repo": "mzy1996/nova_nx",
+    "version": "v1.0.0",
+    "asset": "nova_nx-1.0.0.zip",
+    "projectUrl": "https://github.com/mzy1996/nova_nx",
+    "downloadUrl": "https://github.com/mzy1996/nova_nx/releases/download/v1.0.0/nova_nx-1.0.0.zip"
+  },
+  {
+    "id": "dark-hero-of-sparta",
+    "repo": "iqbalriz/heroofsparta_nx",
+    "version": "0.1.0",
+    "asset": "heroofsparta_nx_0.1.0.zip",
+    "projectUrl": "https://github.com/iqbalriz/heroofsparta_nx",
+    "downloadUrl": "https://github.com/iqbalriz/heroofsparta_nx/releases/download/0.1.0/heroofsparta_nx_0.1.0.zip"
+  },
+  {
+    "id": "dark-nba-street-v3",
+    "repo": "sBananz/nbastreet3",
+    "version": "v1.0.0",
+    "asset": "STREETV3NX.nro",
+    "projectUrl": "https://github.com/sBananz/nbastreet3",
+    "downloadUrl": "https://github.com/sBananz/nbastreet3/releases/download/v1.0.0/STREETV3NX.nro"
+  },
+  {
+    "id": "dark-call-of-duty-modern-warfare-3",
+    "repo": "BanhMi93P/mw3-nx",
+    "version": "v1.0.1",
+    "asset": "mw3-nx-v1.0.1.zip",
+    "projectUrl": "https://github.com/BanhMi93P/mw3-nx",
+    "downloadUrl": "https://github.com/BanhMi93P/mw3-nx/releases/download/v1.0.1/mw3-nx-v1.0.1.zip"
+  },
+  {
+    "id": "dark-wwe-2k14",
+    "repo": "FOTLabs/wwe2k14-nx",
+    "version": "v1.0.1",
+    "asset": "WWE2K14-NX-1.0.1.zip",
+    "projectUrl": "https://github.com/FOTLabs/wwe2k14-nx",
+    "downloadUrl": "https://github.com/FOTLabs/wwe2k14-nx/releases/download/v1.0.1/WWE2K14-NX-1.0.1.zip"
+  },
+  {
+    "id": "dark-devil-may-cry-4-refrain",
+    "repo": "JoaoDavi-201000/DMC4-Refrain-Switch",
+    "version": "1.0.0",
+    "asset": "Devil.May.Cry.4.Refrain.Switch.Port.v1.0.0.zip",
+    "projectUrl": "https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch",
+    "downloadUrl": "https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch/releases/download/1.0.0/Devil.May.Cry.4.Refrain.Switch.Port.v1.0.0.zip"
+  },
+  {
+    "id": "dark-zombieville-usa",
+    "repo": "simplePsyduck/ZombievilleUSA_nx",
+    "version": "v1.0",
+    "asset": "zombievilleusa_nx.nro",
+    "projectUrl": "https://github.com/simplePsyduck/ZombievilleUSA_nx",
+    "downloadUrl": "https://github.com/simplePsyduck/ZombievilleUSA_nx/releases/download/v1.0/zombievilleusa_nx.nro"
+  },
+  {
+    "id": "dark-ftl-faster-than-light",
+    "repo": "Thaolia/FasterThanLight-nx",
+    "version": "v1.0",
+    "asset": "FasterThanLight-nx-1.0.zip",
+    "projectUrl": "https://github.com/Thaolia/FasterThanLight-nx",
+    "downloadUrl": "https://github.com/Thaolia/FasterThanLight-nx/releases/download/v1.0/FasterThanLight-nx-1.0.zip"
+  },
+  {
+    "id": "dark-mirror-s-edge",
+    "repo": "etonedemid/mirrorsedge-nx",
+    "version": "launcher-v1.5.0",
+    "asset": "mirrorsedge-launcher.nro",
+    "projectUrl": "https://github.com/etonedemid/mirrorsedge-nx",
+    "downloadUrl": "https://github.com/etonedemid/mirrorsedge-nx/releases/download/launcher-v1.5.0/mirrorsedge-launcher.nro"
+  },
+  {
+    "id": "dark-import-tuner-challenge",
+    "repo": "EN07Z/itc-nx",
+    "version": "v1.0.0",
+    "asset": "itc-nx.zip",
+    "projectUrl": "https://github.com/EN07Z/itc-nx",
+    "downloadUrl": "https://github.com/EN07Z/itc-nx/releases/download/v1.0.0/itc-nx.zip"
+  },
+  {
+    "id": "dark-pivvot",
+    "repo": "vipotaenko02/pivvot_nx",
+    "version": "v0.9.0",
+    "asset": "pivvot_nx.nro",
+    "projectUrl": "https://github.com/vipotaenko02/pivvot_nx",
+    "downloadUrl": "https://github.com/vipotaenko02/pivvot_nx/releases/download/v0.9.0/pivvot_nx.nro"
+  },
+  {
+    "id": "dark-psychonauts",
+    "repo": "Ligux01/Psychonauts-nx",
+    "version": "v0.5.9",
+    "asset": "psychonauts-nx.nro",
+    "projectUrl": "https://github.com/Ligux01/Psychonauts-nx",
+    "downloadUrl": "https://github.com/Ligux01/Psychonauts-nx/releases/download/v0.5.9/psychonauts-nx.nro"
+  },
+  {
+    "id": "dark-modern-combat-sandstorm",
+    "repo": "mzy1996/mc1_nx",
+    "version": "v1.0.0",
+    "asset": "mc1_nx_v1.0.0_release.zip",
+    "projectUrl": "https://github.com/mzy1996/mc1_nx",
+    "downloadUrl": "https://github.com/mzy1996/mc1_nx/releases/download/v1.0.0/mc1_nx_v1.0.0_release.zip"
+  },
+  {
+    "id": "dark-gears-of-war",
+    "repo": "StevensND/Gears-NX",
+    "version": "1.0.1",
+    "asset": "gears-nx.nro",
+    "projectUrl": "https://github.com/StevensND/Gears-NX",
+    "downloadUrl": "https://github.com/StevensND/Gears-NX/releases/download/1.0.1/gears-nx.nro"
+  },
+  {
+    "id": "dark-dungeon-hunter-2",
+    "repo": "iqbalriz/dungeonhunter2_nx",
+    "version": "0.1.0",
+    "asset": "dungeonhunter2_nx_0.1.0.zip",
+    "projectUrl": "https://github.com/iqbalriz/dungeonhunter2_nx",
+    "downloadUrl": "https://github.com/iqbalriz/dungeonhunter2_nx/releases/download/0.1.0/dungeonhunter2_nx_0.1.0.zip"
+  },
+  {
+    "id": "dark-dungeon-hunter",
+    "repo": "iqbalriz/dungeonhunter_nx",
+    "version": "0.1.0",
+    "asset": "dungeonhunter_nx_0.1.0.zip",
+    "projectUrl": "https://github.com/iqbalriz/dungeonhunter_nx",
+    "downloadUrl": "https://github.com/iqbalriz/dungeonhunter_nx/releases/download/0.1.0/dungeonhunter_nx_0.1.0.zip"
+  },
+  {
+    "id": "dark-sonic-sega-all-stars-racing",
+    "repo": "ChanseyIsTheBest/ssasr-nx",
+    "version": "v1.0.2",
+    "asset": "ssasr-nx.nro",
+    "projectUrl": "https://github.com/ChanseyIsTheBest/ssasr-nx",
+    "downloadUrl": "https://github.com/ChanseyIsTheBest/ssasr-nx/releases/download/v1.0.2/ssasr-nx.nro"
+  },
+  {
+    "id": "dark-modern-combat-2-black-pegasus",
+    "repo": "mzy1996/mc2bp_nx",
+    "version": "v1.0.0",
+    "asset": "mc2bp_nx_v1.0.0.zip",
+    "projectUrl": "https://github.com/mzy1996/mc2bp_nx",
+    "downloadUrl": "https://github.com/mzy1996/mc2bp_nx/releases/download/v1.0.0/mc2bp_nx_v1.0.0.zip"
+  },
+  {
+    "id": "dark-sleeping-dogs",
+    "repo": "BanhMi93P/sleeping-dogs-nx",
+    "version": "v1.0.6",
+    "asset": "sleeping-dogs-nx-v1.0.6.zip",
+    "projectUrl": "https://github.com/BanhMi93P/sleeping-dogs-nx",
+    "downloadUrl": "https://github.com/BanhMi93P/sleeping-dogs-nx/releases/download/v1.0.6/sleeping-dogs-nx-v1.0.6.zip"
+  },
+  {
+    "id": "dark-ilomilo",
+    "repo": "ChanseyIsTheBest/ilomilo-nx",
+    "version": "v1.0.0",
+    "asset": "ilomilo-nx.nro",
+    "projectUrl": "https://github.com/ChanseyIsTheBest/ilomilo-nx",
+    "downloadUrl": "https://github.com/ChanseyIsTheBest/ilomilo-nx/releases/download/v1.0.0/ilomilo-nx.nro"
+  },
+  {
+    "id": "dark-call-of-duty-advanced-warfare",
+    "repo": "yassinsolim/aw-nx",
+    "version": "v0.3.5",
+    "asset": "aw-nx.nro",
+    "projectUrl": "https://github.com/yassinsolim/aw-nx",
+    "downloadUrl": "https://github.com/yassinsolim/aw-nx/releases/download/v0.3.5/aw-nx.nro"
+  },
+  {
+    "id": "dark-fable-ii",
+    "repo": "Ad0ky/Fable-2-Recomp",
+    "version": "V0.0.3_pre_alpha",
+    "asset": "Fable2_switch_v0.0.3.zip",
+    "projectUrl": "https://github.com/Ad0ky/Fable-2-Recomp",
+    "downloadUrl": "https://github.com/Ad0ky/Fable-2-Recomp/releases/download/V0.0.3_pre_alpha/Fable2_switch_v0.0.3.zip"
+  },
+  {
+    "id": "dark-tekken-6",
+    "repo": "xsaja/tekken6-nx",
+    "version": "v2.0.0",
+    "asset": "tekken6-nx.nro",
+    "projectUrl": "https://github.com/xsaja/tekken6-nx",
+    "downloadUrl": "https://github.com/xsaja/tekken6-nx/releases/download/v2.0.0/tekken6-nx.nro"
+  },
+  {
+    "id": "dark-resident-evil-outbreak",
+    "repo": "alexyt2021es/REO-NX",
+    "version": "1.0.1",
+    "asset": "REO-NX-1.0.1.zip",
+    "projectUrl": "https://gitlab.com/alexyt2021es/REO-NX",
+    "downloadUrl": "https://gitlab.com/api/v4/projects/alexyt2021es%2FREO-NX/packages/generic/reo-nx/1.0.1/REO-NX-1.0.1.zip"
+  },
+  {
+    "id": "dark-timeshift",
+    "repo": "Vasin228/timeshift-nx",
+    "version": "p310-notel",
+    "asset": "TimeShift-NX_p310-notel_GitHub_Release.zip",
+    "projectUrl": "https://github.com/Vasin228/timeshift-nx",
+    "downloadUrl": "https://github.com/Vasin228/timeshift-nx/releases/download/p310-notel/TimeShift-NX_p310-notel_GitHub_Release.zip"
+  },
+  {
+    "id": "dark-gangstar-miami-vindication",
+    "repo": "iqbalriz/gangstarmiami_nx",
+    "version": "0.1.0",
+    "asset": "gangstarmiami_nx_0.1.0.zip",
+    "projectUrl": "https://github.com/iqbalriz/gangstarmiami_nx",
+    "downloadUrl": "https://github.com/iqbalriz/gangstarmiami_nx/releases/download/0.1.0/gangstarmiami_nx_0.1.0.zip"
+  },
+  {
+    "id": "dark-james-cameron-s-avatar",
+    "repo": "iqbalriz/avatar_nx",
+    "version": "0.1.0",
+    "asset": "avatar_nx_0.1.0.zip",
+    "projectUrl": "https://github.com/iqbalriz/avatar_nx",
+    "downloadUrl": "https://github.com/iqbalriz/avatar_nx/releases/download/0.1.0/avatar_nx_0.1.0.zip"
+  },
+  {
+    "id": "dark-x-men-origins-wolverine-uncaged-edition",
+    "repo": "ramonDias07/XMOW-nx",
+    "version": "v1.1",
+    "asset": "XMOW-nx-v1.1.zip",
+    "projectUrl": "https://github.com/ramonDias07/XMOW-nx",
+    "setupAsset": "XMOW-nx-installer-v1.1.zip",
+    "downloadUrl": "https://github.com/ramonDias07/XMOW-nx/releases/download/v1.1/XMOW-nx-v1.1.zip"
+  },
+  {
+    "id": "dark-metal-gear-rising-revengeance",
+    "repo": "Spawnn-7/Mgrr-nx",
+    "version": "v1.0",
+    "asset": "Mgrr-nx.nro",
+    "projectUrl": "https://github.com/Spawnn-7/Mgrr-nx",
+    "downloadUrl": "https://github.com/Spawnn-7/Mgrr-nx/releases/download/v1.0/Mgrr-nx.nro"
+  },
+  {
+    "id": "dark-ssx-3",
+    "repo": "sBananz/SSX3NX",
+    "version": "v1.2.2",
+    "asset": "SSX3NX.nro",
+    "projectUrl": "https://github.com/sBananz/SSX3NX",
+    "downloadUrl": "https://github.com/sBananz/SSX3NX/releases/download/v1.2.2/SSX3NX.nro"
+  },
+  {
+    "id": "dark-dmc-devil-may-cry",
+    "repo": "BanhMi93P/dmc_devil-nx",
+    "version": "v1.0.1",
+    "asset": "dmc_devil-nx-v1.0.1.zip",
+    "projectUrl": "https://github.com/BanhMi93P/dmc_devil-nx",
+    "downloadUrl": "https://github.com/BanhMi93P/dmc_devil-nx/releases/download/v1.0.1/dmc_devil-nx-v1.0.1.zip"
+  },
+  {
+    "id": "dark-poker-smash",
+    "repo": "ChanseyIsTheBest/pokersmash-nx",
+    "version": "v1.0.0",
+    "asset": "pokersmash-nx.nro",
+    "projectUrl": "https://github.com/ChanseyIsTheBest/pokersmash-nx",
+    "downloadUrl": "https://github.com/ChanseyIsTheBest/pokersmash-nx/releases/download/v1.0.0/pokersmash-nx.nro"
+  },
+  {
+    "id": "dark-nba-street-vol-2",
+    "repo": "sBananz/STREETV2-NX",
+    "version": "v1.2.5",
+    "asset": "NBASV2NX.nro",
+    "projectUrl": "https://github.com/sBananz/STREETV2-NX",
+    "downloadUrl": "https://github.com/sBananz/STREETV2-NX/releases/download/v1.2.5/NBASV2NX.nro"
+  },
+  {
+    "id": "dark-return-to-castle-wolfenstein",
+    "repo": "g-brrzzn/return-to-castle-nx",
+    "version": "v1.2.0",
+    "asset": "return-to-castle-nx-v1.2.0.zip",
+    "projectUrl": "https://github.com/g-brrzzn/return-to-castle-nx",
+    "downloadUrl": "https://github.com/g-brrzzn/return-to-castle-nx/releases/download/v1.2.0/return-to-castle-nx-v1.2.0.zip"
+  },
+  {
+    "id": "dark-touhou-20-fossilized-wonders",
+    "repo": "saekaze/th20-switch",
+    "version": "v1.00a-r1",
+    "asset": "touhou20.nro",
+    "projectUrl": "https://github.com/saekaze/th20-switch",
+    "downloadUrl": "https://github.com/saekaze/th20-switch/releases/download/v1.00a-r1/touhou20.nro"
+  },
+  {
+    "id": "dark-sonic-3d-blast",
+    "repo": "simplePsyduck/OpenSpinDrift_nx",
+    "version": "v1.0.1",
+    "asset": "OpenSpinDrift_nx.nro",
+    "projectUrl": "https://github.com/simplePsyduck/OpenSpinDrift_nx",
+    "downloadUrl": "https://github.com/simplePsyduck/OpenSpinDrift_nx/releases/download/v1.0.1/OpenSpinDrift_nx.nro"
+  },
+  {
+    "id": "dark-harvest-moon-magical-melody",
+    "repo": "zxkzxx/HMMMGC-NX",
+    "version": "0.2.0",
+    "asset": "hmmmgc-nx-v0.2.0.zip",
+    "projectUrl": "https://github.com/zxkzxx/HMMMGC-NX",
+    "downloadUrl": "https://github.com/zxkzxx/HMMMGC-NX/releases/download/0.2.0/hmmmgc-nx-v0.2.0.zip"
+  },
+  {
+    "id": "dark-max-payne-2-the-fall-of-max-payne",
+    "repo": "maafeu/MPayne2-nx",
+    "version": "v1.0.2",
+    "asset": "MPayne2-nx.nro",
+    "projectUrl": "https://github.com/maafeu/MPayne2-nx",
+    "downloadUrl": "https://github.com/maafeu/MPayne2-nx/releases/download/v1.0.2/MPayne2-nx.nro"
+  },
+  {
+    "id": "dark-pokemon-pinball",
+    "repo": "Niecks90/pinball-nx",
+    "version": "v0.2.0",
+    "asset": "pinball-nx.nro",
+    "projectUrl": "https://github.com/Niecks90/pinball-nx",
+    "downloadUrl": "https://github.com/Niecks90/pinball-nx/releases/download/v0.2.0/pinball-nx.nro"
+  },
+  {
+    "id": "dark-touhou-17-wily-beast-and-weakest-creature",
+    "repo": "saekaze/th17-switch",
+    "version": "v1.00b-r1",
+    "asset": "touhou17.nro",
+    "projectUrl": "https://github.com/saekaze/th17-switch",
+    "downloadUrl": "https://github.com/saekaze/th17-switch/releases/download/v1.00b-r1/touhou17.nro"
+  },
+  {
+    "id": "dark-sonic-dream-team",
+    "repo": "Thorhax/SonicDreamTeam-NX",
+    "version": "v1.10.3-r2",
+    "asset": "sdt_nx.nro",
+    "projectUrl": "https://github.com/Thorhax/SonicDreamTeam-NX",
+    "downloadUrl": "https://github.com/Thorhax/SonicDreamTeam-NX/releases/download/v1.10.3-r2/sdt_nx.nro"
+  },
+  {
+    "id": "dark-kid-icarus-uprising",
+    "repo": "Angle-Brackets/UprisingRecompiled",
+    "version": "v0.4.2",
+    "asset": "UprisingNX-v0.4.2-switch.zip",
+    "projectUrl": "https://github.com/Angle-Brackets/UprisingRecompiled",
+    "downloadUrl": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.2/UprisingNX-v0.4.2-switch.zip"
+  },
+  {
+    "id": "dark-twisted-metal-black",
+    "repo": "alexyt2021es/TMB-NX",
+    "version": "1.0",
+    "asset": "tmb-nx.nro",
+    "projectUrl": "https://gitlab.com/alexyt2021es/TMB-NX",
+    "downloadUrl": "https://gitlab.com/api/v4/projects/alexyt2021es%2FTMB-NX/packages/generic/tmb-nx/1.0/tmb-nx.nro"
+  },
+  {
+    "id": "dark-phantasy-star-online-episode-i-ii-plus",
+    "repo": "FurryLilManChild/PSOPlus-nx",
+    "version": "PSOplus-nx-1.2.0",
+    "asset": "PSOPlus-nx-1.2.0.zip",
+    "projectUrl": "https://github.com/FurryLilManChild/PSOPlus-nx",
+    "downloadUrl": "https://github.com/FurryLilManChild/PSOPlus-nx/releases/download/PSOplus-nx-1.2.0/PSOPlus-nx-1.2.0.zip"
+  },
+  {
+    "id": "dark-far-cry-3",
+    "repo": "plv890/F-Cry3-NX",
+    "version": "v1.6",
+    "asset": "F-Cry3-NX-v1.6.zip",
+    "projectUrl": "https://github.com/plv890/F-Cry3-NX",
+    "downloadUrl": "https://github.com/plv890/F-Cry3-NX/releases/download/v1.6/F-Cry3-NX-v1.6.zip"
+  },
+  {
+    "id": "dark-ridge-racer-6",
+    "repo": "ChanseyIsTheBest/rr6-nx",
+    "version": "v1.0.3.1",
+    "asset": "rr6-nx.nro",
+    "projectUrl": "https://github.com/ChanseyIsTheBest/rr6-nx",
+    "downloadUrl": "https://github.com/ChanseyIsTheBest/rr6-nx/releases/download/v1.0.3.1/rr6-nx.nro"
+  },
+  {
+    "id": "dark-sonic-all-stars-racing-transformed",
+    "repo": "ChanseyIsTheBest/sasrt-nx",
+    "version": "v1.0.1",
+    "asset": "sasrt.nro",
+    "projectUrl": "https://github.com/ChanseyIsTheBest/sasrt-nx",
+    "downloadUrl": "https://github.com/ChanseyIsTheBest/sasrt-nx/releases/download/v1.0.1/sasrt.nro"
+  },
+  {
+    "id": "dark-oni",
+    "repo": "unsupported-transceiver/oni-pc-game-on-nintendo-switch",
+    "version": "Build do repositório",
+    "asset": "oni_nx.nro",
+    "projectUrl": "https://github.com/unsupported-transceiver/oni-pc-game-on-nintendo-switch",
+    "monitorOnly": true,
+    "downloadUrl": "https://raw.githubusercontent.com/unsupported-transceiver/oni-pc-game-on-nintendo-switch/e2a5b645da71ed404802d18eb1722d5b37891a94/oni_nx.nro"
+  },
+  {
+    "id": "dark-demon-s-souls",
+    "repo": "plv890/dsouls-nx",
+    "version": "v0.2",
+    "asset": "DSouls-NX-0.2.zip",
+    "projectUrl": "https://github.com/plv890/dsouls-nx",
+    "downloadUrl": "https://github.com/plv890/dsouls-nx/releases/download/v0.2/DSouls-NX-0.2.zip"
+  },
+  {
+    "id": "dark-gravity-rush",
+    "repo": "Electr0Whale/nx-gravityrush",
+    "version": "v1.0.0",
+    "asset": "GravityRush.nro",
+    "projectUrl": "https://github.com/Electr0Whale/nx-gravityrush",
+    "downloadUrl": "https://github.com/Electr0Whale/nx-gravityrush/releases/download/v1.0.0/GravityRush.nro"
+  },
+  {
+    "id": "dark-pro-evolution-soccer-6",
+    "repo": "alexyt2021es/PES6-NX",
+    "version": "1.0",
+    "asset": "pes6-nx.nro",
+    "projectUrl": "https://gitlab.com/alexyt2021es/PES6-NX",
+    "downloadUrl": "https://gitlab.com/alexyt2021es/PES6-NX/-/releases/1.0/downloads/pes6-nx.nro"
+  },
+  {
+    "id": "dark-knuckles-chaotix",
+    "repo": "Thorhax/ChaotixRecompiled",
+    "version": "v1.0.4",
+    "asset": "ChaotixRecompiled.nro",
+    "projectUrl": "https://github.com/Thorhax/ChaotixRecompiled",
+    "downloadUrl": "https://github.com/Thorhax/ChaotixRecompiled/releases/download/v1.0.4/ChaotixRecompiled.nro"
+  },
+  {
+    "id": "dark-sonic-rush",
+    "repo": "FurryLilManChild/SonicRush-nx",
+    "version": "sonicrush-nx-0.5.0",
+    "asset": "SonicRush-nx-0.5.0.zip",
+    "projectUrl": "https://github.com/FurryLilManChild/SonicRush-nx",
+    "downloadUrl": "https://github.com/FurryLilManChild/SonicRush-nx/releases/download/sonicrush-nx-0.5.0/SonicRush-nx-0.5.0.zip"
+  }
+]

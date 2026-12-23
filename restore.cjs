@@ -1,0 +1,11 @@
+const fs=require("node:fs");
+const assert=require("node:assert/strict");
+const old=require("./previous.json");
+const ports=require("./sources.json");
+const {validatedReleaseState}=require("./releases");
+assert.equal(old.schema,1);
+assert.deepEqual(validatedReleaseState(ports,old).entries,old.entries);
+assert.deepEqual(Object.keys(old.status).sort(),ports.map(p=>p.id).sort());
+fs.mkdirSync("public",{recursive:true});
+fs.writeFileSync("public/releases.json",JSON.stringify({...old,restoredFrom:old.updatedAt,updatedAt:new Date().toISOString()},null,2)+"\n");
+fs.writeFileSync("public/index.html",'<title>Switch Ports API</title><a href="./releases.json">Switch Ports releases</a>');
