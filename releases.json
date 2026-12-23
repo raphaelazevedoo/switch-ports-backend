@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T15:42:13.977Z",
+  "updatedAt": "2026-12-23T19:54:44.122Z",
   "entries": {
     "spongebob-plankton": {
       "version": "v1.0.1",
@@ -39,200 +39,233 @@
   },
   "status": {
     "alien-shooter": {
+      "bytes": 2714522,
       "repo": "BanhMi93P/alien-shooter-nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
     "ben-10": {
+      "bytes": 27292215,
       "repo": "LaLemniscata/ben10-nx",
       "version": "v1.1.4",
       "change": "unchanged",
       "health": "available"
     },
     "ace-combat-6": {
+      "bytes": 37196404,
       "repo": "Wivi2013/gracemeria-nx",
       "version": "1.0.3",
       "change": "unchanged",
       "health": "available"
     },
     "gta-san-andreas": {
+      "bytes": 6302181,
       "repo": "Holymagi/CarlNX",
       "version": "v0.7.0",
       "change": "unchanged",
       "health": "available"
     },
     "counter-strike-source": {
+      "bytes": 20585787,
       "repo": "NaGaa95/css_nx",
       "version": "1.0.3",
       "change": "unchanged",
       "health": "available"
     },
     "fear-2": {
+      "bytes": 27206987,
       "repo": "ipungsx/fear2X360-Port-Switch",
       "version": "v0.13.10",
       "change": "unchanged",
       "health": "available"
     },
     "heroes-lore-3": {
+      "bytes": 56041285,
       "repo": "davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia",
       "version": "v1.0.10",
       "change": "unchanged",
       "health": "available"
     },
     "heroes-lore-zero": {
+      "bytes": 88133443,
       "repo": "davidkalil10/Heroes-Lore-Zero-Recomp",
       "version": "v1.0.19",
       "change": "unchanged",
       "health": "available"
     },
     "heroes-lore-2": {
+      "bytes": 69034336,
       "repo": "davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
       "version": "v0.2.19",
       "change": "unchanged",
       "health": "available"
     },
     "lost-planet-2": {
+      "bytes": 52424224,
       "repo": "ramonDias07/LP2-nx",
       "version": "v1.0.2",
       "change": "unchanged",
       "health": "available"
     },
     "injustice": {
+      "bytes": 124172986,
       "repo": "FelipheStival/injustice-nx",
       "version": "v0.0.5",
       "change": "unchanged",
       "health": "available"
     },
     "heroes-lore-5": {
+      "bytes": 33859587,
       "repo": "davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp",
       "version": "v1.1.6",
       "change": "unchanged",
       "health": "available"
     },
-    "sonic-2006": {
-      "repo": "ChanseyIsTheBest/MarathonRecomp-NX",
-      "version": "1.0.3",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "senran-kagura": {
-      "repo": "roger719/EstivalRecomp",
-      "version": "v0.2-switch",
-      "change": "unchanged",
-      "health": "available"
-    },
     "splinter-cell-conviction": {
+      "bytes": 3316334,
       "repo": "iqbalriz/splintercell_nx",
       "version": "0.1.0",
       "change": "unchanged",
       "health": "available"
     },
+    "senran-kagura": {
+      "bytes": 86147412,
+      "repo": "roger719/EstivalRecomp",
+      "version": "v0.2-switch",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "sonic-2006": {
+      "bytes": 61419106,
+      "repo": "ChanseyIsTheBest/MarathonRecomp-NX",
+      "version": "1.0.3",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "spongebob-plankton": {
+      "bytes": 71805998,
+      "repo": "iqbalriz/spongebob-nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "tenchu-z": {
+      "bytes": 15979329,
       "repo": "ipungsx/tenchuZx360-Port-Switch",
       "version": "v0.5.2-fix2",
       "change": "unchanged",
       "health": "available"
     },
     "amazing-spider-man": {
+      "bytes": 180545881,
       "repo": "daitama/re_tasm-nx",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
-    "spongebob-plankton": {
-      "repo": "iqbalriz/spongebob-nx",
-      "version": "v1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "the-evil-within": {
+      "bytes": 158508727,
       "repo": "BanhMi93P/evil_within-nx",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "doom-3": {
+      "bytes": 6667961,
       "repo": "fgsfdsfgs/dhewm3",
       "version": "v0.1.0_nx",
       "change": "unchanged",
       "health": "available"
     },
     "diablo": {
+      "bytes": 20887823,
       "repo": "diasurgical/DevilutionX",
       "version": "1.5.5",
       "change": "unchanged",
       "health": "available"
     },
-    "quake-3": {
-      "repo": "fgsfdsfgs/ioq3",
-      "version": "v0.3.0-nx",
-      "change": "unchanged",
-      "health": "available"
-    },
     "tomb-raider": {
+      "bytes": 2874740,
       "repo": "XProger/OpenLara",
       "version": "latest",
       "change": "unchanged",
       "health": "available"
     },
+    "quake-3": {
+      "bytes": 4653619,
+      "repo": "fgsfdsfgs/ioq3",
+      "version": "v0.3.0-nx",
+      "change": "unchanged",
+      "health": "available"
+    },
     "openttd": {
+      "bytes": 75685473,
       "repo": "rsn8887/openttd",
       "version": "v1.07-switch",
       "change": "unchanged",
       "health": "available"
     },
-    "sonic-robo-blast-2": {
-      "repo": "P-AS/srb2-switch",
-      "version": "v2.2.13",
-      "change": "unchanged",
-      "health": "available"
-    },
     "nfs-underground-2": {
+      "bytes": 16612282,
       "repo": "antoxa2584x/nfsu2-sw",
       "version": "v0.6.0",
       "change": "unchanged",
       "health": "available"
     },
+    "sonic-robo-blast-2": {
+      "bytes": 149986693,
+      "repo": "P-AS/srb2-switch",
+      "version": "v2.2.13",
+      "change": "unchanged",
+      "health": "available"
+    },
     "flatout-2": {
+      "bytes": 12874564,
       "repo": "antoxa2584x/flatout2-sw",
       "version": "v0.2.1",
       "change": "unchanged",
       "health": "available"
     },
-    "zelda-phantom-hourglass": {
-      "repo": "Eladerino/phantom-tracks-nx",
-      "version": "v0.2.0",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "mario-kart-ds": {
-      "repo": "xflipperkast/MKDS_RE_NX",
-      "version": "v1.0.3",
-      "change": "unchanged",
-      "health": "available"
-    },
     "zelda-ocarina-of-time": {
+      "bytes": 20917436,
       "repo": "timschneeb/Shipwright-Switch",
       "version": "9.3.3-nx1",
       "change": "unchanged",
       "health": "available"
     },
-    "space-station-silicon-valley": {
-      "repo": "Hellsing/sssv-nx",
-      "version": "v1.1.0",
+    "mario-kart-ds": {
+      "bytes": 19157463,
+      "repo": "xflipperkast/MKDS_RE_NX",
+      "version": "v1.0.3",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "zelda-phantom-hourglass": {
+      "bytes": 44042309,
+      "repo": "Eladerino/phantom-tracks-nx",
+      "version": "v0.2.0",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "super-mario-3d-land": {
+      "bytes": 40306202,
+      "repo": "Thorhax/sm3dl-nx",
+      "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
     "f-zero-gx": {
+      "bytes": 6459402,
       "repo": "Thaolia/FZeroGX-nx",
       "version": "v0.1.0-rc1",
       "change": "unchanged",
       "health": "available"
     },
-    "super-mario-3d-land": {
-      "repo": "Thorhax/sm3dl-nx",
-      "version": "v1.0.1",
+    "space-station-silicon-valley": {
+      "bytes": 13194906,
+      "repo": "Hellsing/sssv-nx",
+      "version": "v1.1.0",
       "change": "unchanged",
       "health": "available"
     },
@@ -242,33 +275,38 @@
       "change": "unchanged",
       "health": "monitor-only"
     },
-    "dark-dragon-ball-z-burst-limit": {
-      "repo": "alexyt2021es/DBZBL-NX",
-      "version": "1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-gravity-defied": {
+      "bytes": 9918777,
       "repo": "The1Day/gravity-defied-nx",
       "version": "v0.1.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-dragon-ball-z-burst-limit": {
+      "bytes": 21341441,
+      "repo": "alexyt2021es/DBZBL-NX",
+      "version": "1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-driver-san-francisco": {
+      "bytes": 37696502,
       "repo": "YottaImoto/DRVSF-NX",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-mega-man-w": {
-      "repo": "Vroccolli/mega-man-w-switch-homebrew",
-      "version": "v0.1.0",
+    "dark-road-rash-jailbreak": {
+      "bytes": 3208220,
+      "repo": "toxicUnicorn/roadrash-jailbreak-decomp",
+      "version": "v0.6.1-beta",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-road-rash-jailbreak": {
-      "repo": "toxicUnicorn/roadrash-jailbreak-decomp",
-      "version": "v0.6.1-beta",
+    "dark-mega-man-w": {
+      "bytes": 18146310,
+      "repo": "Vroccolli/mega-man-w-switch-homebrew",
+      "version": "v0.1.0",
       "change": "unchanged",
       "health": "available"
     },
@@ -279,32 +317,37 @@
       "health": "monitor-only"
     },
     "dark-ssx-on-tour": {
+      "bytes": 69834949,
       "repo": "sBananz/SSXOnTourNX",
       "version": "v0.9.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-transformers-the-game": {
+      "bytes": 72177916,
       "repo": "iqbalriz/transformers-nx",
       "version": "v1.4.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-bully-anniversary-edition": {
+      "bytes": 63393482,
+      "repo": "wiredlainn/Bully-NX",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-wwe-all-stars": {
+      "bytes": 46605448,
       "repo": "kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-burnout-revenge": {
+      "bytes": 59086890,
       "repo": "JediSolar1/burnout-nx",
       "version": "release-0.1.1",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-bully-anniversary-edition": {
-      "repo": "wiredlainn/Bully-NX",
-      "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
@@ -315,138 +358,161 @@
       "health": "monitor-only"
     },
     "dark-mega-man-x-dive-offline": {
+      "bytes": 6320531,
       "repo": "NaGaa95/xdive_nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
     "dark-warhammer-40-000-space-marine": {
+      "bytes": 62015742,
       "repo": "BanhMi93P/spacemarine-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-test-drive-unlimited": {
-      "repo": "cellux1002/TDU-nx",
-      "version": "v0.2.1",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-scarface-the-world-is-yours": {
-      "repo": "VadimVF2312/scarface-nx",
-      "version": "v0.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-mega-man-regeared-up": {
+      "bytes": 6045380,
       "repo": "slashieeee/megamangg_nx",
       "version": "v0.3.4",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-scarface-the-world-is-yours": {
+      "bytes": 34541565,
+      "repo": "VadimVF2312/scarface-nx",
+      "version": "v0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-test-drive-unlimited": {
+      "bytes": 32031791,
+      "repo": "cellux1002/TDU-nx",
+      "version": "v0.2.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-el-chavo-kart": {
+      "bytes": 50639349,
       "repo": "FelipheStival/chaves-kart-nx",
       "version": "0.0.4",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-phigros": {
-      "repo": "ChanseyIsTheBest/phigros_nx",
-      "version": "1.0.3",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-pro-evolution-soccer-2013": {
+      "bytes": 94204279,
       "repo": "Ibnuard/pes13_nx",
       "version": "v0.4.2",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-the-sims": {
-      "repo": "Reyanon/VitaSim-NX",
-      "version": "v1.3.1",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-dragon-ball-z-infinite-world": {
-      "repo": "alexyt2021es/DBZIW-NX",
-      "version": "1.2.1",
+    "dark-phigros": {
+      "bytes": 6641422,
+      "repo": "ChanseyIsTheBest/phigros_nx",
+      "version": "1.0.3",
       "change": "unchanged",
       "health": "available"
     },
     "dark-halo-2": {
+      "bytes": 125440,
       "repo": "dukeflywalker/h2nx",
       "version": "v1.1.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-dragon-ball-z-infinite-world": {
+      "bytes": 21065928,
+      "repo": "alexyt2021es/DBZIW-NX",
+      "version": "1.2.1",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-the-sims": {
+      "bytes": 4545853,
+      "repo": "Reyanon/VitaSim-NX",
+      "version": "v1.3.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-crash-bash": {
+      "bytes": 1784834,
       "repo": "alexyt2021es/CrashBash-NX",
       "version": "1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-project-gotham-racing-4": {
+      "bytes": 117116248,
       "repo": "ChanseyIsTheBest/pgr4-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
     "dark-spider-man-edge-of-time": {
+      "bytes": 524996249,
       "repo": "boraeskicioglu/edge_of_time_nx",
       "version": "1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-quadropus-rampage": {
+      "bytes": 5232397,
       "repo": "hazevauks/quadropusrampage_nx",
       "version": "v0.1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-world-of-demons": {
-      "repo": "BanhMi93P/wod-nx",
-      "version": "v1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-watch-dogs": {
+      "bytes": 349917629,
       "repo": "BanhMi93P/watchdogs-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-miside": {
-      "repo": "BanhMi93P/miside-nx",
-      "version": "v1.0.1",
+    "dark-world-of-demons": {
+      "bytes": 7934220,
+      "repo": "BanhMi93P/wod-nx",
+      "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-the-dishwasher-vampire-smile": {
+      "bytes": 159065137,
       "repo": "youlaX/xna360-nx",
       "version": "v0.1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-gambonanza": {
+      "bytes": 2587517,
       "repo": "lucarchives/Gambonanza-NX",
       "version": "v1.1.6",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-miside": {
+      "bytes": 7487809,
+      "repo": "BanhMi93P/miside-nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-n": {
+      "bytes": 52935463,
       "repo": "JediSolar1/N_PLUS-NX",
       "version": "release-0.1.3",
       "change": "unchanged",
       "health": "available"
     },
     "dark-need-for-speed-most-wanted-2012": {
+      "bytes": 5107662,
       "repo": "SantiBros/NFSMostWanted2012-Android-Switch",
       "version": "v0.4.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-castlevania-the-adventure-rebirth": {
+      "bytes": 8223377,
       "repo": "sodasoba1/castlevania-rebirth-recomp-switch",
       "version": "v0.2.0",
       "change": "unchanged",
@@ -458,113 +524,124 @@
       "change": "unchanged",
       "health": "monitor-only"
     },
-    "dark-fuzion-frenzy": {
-      "repo": "brendongl/fuzionfrenzy-nx",
-      "version": "v0.1.4",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-gran-turismo-4": {
+      "bytes": 22421291,
       "repo": "MicleaChristian/GT4-revisited",
       "version": "switch-specii-v1.2",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-kung-fu-chaos": {
-      "repo": "OutlastCode/Kung-Fu-Chaos-SwitchPort",
-      "version": "v0.6.3",
+    "dark-fuzion-frenzy": {
+      "bytes": 49546547,
+      "repo": "brendongl/fuzionfrenzy-nx",
+      "version": "v0.1.4",
       "change": "unchanged",
       "health": "available"
     },
     "dark-lego-the-lord-of-the-rings": {
+      "bytes": 36695020,
       "repo": "g-brrzzn/lego-lord-of-the-rings-nx",
       "version": "v0.2.1",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-kung-fu-chaos": {
+      "bytes": 3294024,
+      "repo": "OutlastCode/Kung-Fu-Chaos-SwitchPort",
+      "version": "v0.6.3",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-nfl-street-2": {
+      "bytes": 62643741,
       "repo": "sBananz/nflstreet2",
       "version": "v0.9.1",
       "change": "unchanged",
       "health": "available"
     },
     "dark-crash-team-racing": {
+      "bytes": 1519472,
       "repo": "alexyt2021es/CTR-NX",
       "version": "1.1",
       "change": "unchanged",
       "health": "available"
     },
     "dark-fifa-street": {
+      "bytes": 33813716,
       "repo": "xsaja/street-nx",
       "version": "v0.1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-prototype": {
+      "bytes": 98629835,
       "repo": "lemasterxar5/blacklight_reswitch",
       "version": "1.2.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-psi-ops-the-mindgate-conspiracy": {
-      "repo": "ModSeS/Psi-Ops-Switch",
-      "version": "v0.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-fallout-new-vegas": {
+      "bytes": 44779713,
       "repo": "CypherNoodle/FNV-NX",
       "version": "v1.3",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-psi-ops-the-mindgate-conspiracy": {
+      "bytes": 26912447,
+      "repo": "ModSeS/Psi-Ops-Switch",
+      "version": "v0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-yu-gi-oh-forbidden-memories": {
+      "bytes": 17942054,
       "repo": "Hellsing/yugiohfmr-nx",
       "version": "v0.3.1.2",
       "change": "unchanged",
       "health": "available"
     },
     "dark-gangstar-west-coast-hustle": {
+      "bytes": 3726561,
       "repo": "iqbalriz/gangstarwch_nx",
       "version": "0.1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-9dragons-cuu-long-tranh-ba": {
-      "repo": "BanhMi93P/9dragons-nx",
-      "version": "v1.0.8",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-diablo-hellfire": {
+      "bytes": 20887823,
       "repo": "diasurgical/DevilutionX",
       "version": "1.5.5",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-kane-lynch-dead-men": {
-      "repo": "iqbalriz/kanelynch-nx",
-      "version": "v1.0.2",
+    "dark-9dragons-cuu-long-tranh-ba": {
+      "bytes": 4479336613,
+      "repo": "BanhMi93P/9dragons-nx",
+      "version": "v1.0.8",
       "change": "unchanged",
       "health": "available"
     },
     "dark-fight-night-champion": {
+      "bytes": 134879152,
       "repo": "berio23/FightingNX",
       "version": "tools-2",
       "change": "unchanged",
       "health": "available"
     },
     "dark-fallout-3": {
+      "bytes": 49281576,
       "repo": "YottaImoto/F3NX",
       "version": "v1.0.4",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-barnyard": {
-      "repo": "JohnJames29/Barnyard-NX",
-      "version": "v1.0.0",
+    "dark-kane-lynch-dead-men": {
+      "bytes": 80325459,
+      "repo": "iqbalriz/kanelynch-nx",
+      "version": "v1.0.2",
       "change": "unchanged",
-      "health": "monitor-only"
+      "health": "available"
     },
     "dark-to-heart": {
       "repo": "760194962/toheart-nx",
@@ -572,405 +649,478 @@
       "change": "unchanged",
       "health": "monitor-only"
     },
+    "dark-barnyard": {
+      "repo": "JohnJames29/Barnyard-NX",
+      "version": "v1.0.0",
+      "change": "unchanged",
+      "health": "monitor-only"
+    },
     "dark-secret-of-evermore": {
+      "bytes": 11380231,
       "repo": "Thorhax/SecretOfEvermore-NX",
       "version": "v1.1.2",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-angry-birds-rio": {
-      "repo": "aks796/abrio_nx",
-      "version": "1.0.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-angry-birds-seasons": {
+      "bytes": 3124958,
       "repo": "aks796/abseasons_nx",
       "version": "1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-angry-birds-star-wars": {
+      "bytes": 3100478,
       "repo": "aks796/abstarwars_nx",
       "version": "1.0.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-angry-birds-rio": {
+      "bytes": 3078414,
+      "repo": "aks796/abrio_nx",
+      "version": "1.0.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-rainbow-six-shadow-vanguard": {
+      "bytes": 6039446,
       "repo": "mzy1996/rainbowsix_shadow_vanguard_nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
     "dark-colin-mcrae-rally-2-0": {
+      "bytes": 4891076,
       "repo": "kenowall/ColinMcRaeRally2.0-SWITCH",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-rainbow-six-vegas": {
+      "bytes": 58261220,
       "repo": "ipungsx/TCRSVx360-Port-Switch",
       "version": "0.1.4",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-prince-of-persia-the-sands-of-time": {
+      "bytes": 35938897,
+      "repo": "barelyagamer/rePOP-Switch",
+      "version": "v1.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-rainbow-six-vegas-2": {
+      "bytes": 53526420,
       "repo": "ipungsx/TCRSV2x360-Port-Switch",
       "version": "v0.1.21",
       "change": "unchanged",
       "health": "available"
     },
     "dark-magic-the-gathering-duels-of-the-planeswalkers-2015": {
+      "bytes": 7611344,
       "repo": "IgnacioLeivaP/m15-nx",
       "version": "v1.1.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-prince-of-persia-the-sands-of-time": {
-      "repo": "barelyagamer/rePOP-Switch",
-      "version": "v1.1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-scooby-doo-night-of-100-frights": {
+      "bytes": 10491058,
       "repo": "matthewperiut/night100",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-the-elder-scrolls-iv-oblivion": {
+      "bytes": 161134739,
       "repo": "nxoblivion/NXOblivion",
       "version": "v0.1.23",
       "change": "unchanged",
       "health": "available"
     },
     "dark-magic-the-gathering-duels-of-the-planeswalkers-2014": {
+      "bytes": 7607168,
       "repo": "IgnacioLeivaP/m14-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-madagascar-escape-2-africa": {
-      "repo": "JohnJames29/ME2A-NX",
-      "version": "v1.0.2",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-dark-souls-ii-scholar-of-the-first-sin": {
+      "bytes": 41913371,
       "repo": "liartes/ds2-nx",
       "version": "0.0.7",
       "change": "unchanged",
       "health": "available"
     },
     "dark-final-fantasy-xiii-2": {
+      "bytes": 47835460,
       "repo": "recomp-nx/fnxf_xiii-2",
       "version": "1.0.2",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-sonic-pocket-adventure": {
-      "repo": "boraeskicioglu/sonic-pocket-redux-nx",
-      "version": "0.1.1",
+    "dark-madagascar-escape-2-africa": {
+      "bytes": 103746268,
+      "repo": "JohnJames29/ME2A-NX",
+      "version": "v1.0.2",
       "change": "unchanged",
       "health": "available"
     },
     "dark-project-gotham-racing-3": {
+      "bytes": 56889530,
       "repo": "ChanseyIsTheBest/pgr3-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-sonic-pocket-adventure": {
+      "bytes": 3109996,
+      "repo": "boraeskicioglu/sonic-pocket-redux-nx",
+      "version": "0.1.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-adventure-time-card-wars-kingdom": {
+      "bytes": 20024004,
       "repo": "simplePsyduck/cwkingdom_nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-lost-planet-3": {
-      "repo": "ramonDias07/LP3-nx",
-      "version": "v0.5",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-dungeon-defenders": {
-      "repo": "Zumoly/dungeon-defenders-nx",
-      "version": "v0.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-n-o-v-a-near-orbit-vanguard-alliance": {
+      "bytes": 29299060,
       "repo": "mzy1996/nova_nx",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-nba-street-v3": {
-      "repo": "sBananz/nbastreet3",
-      "version": "v1.0.0",
+    "dark-dungeon-defenders": {
+      "bytes": 85392142,
+      "repo": "Zumoly/dungeon-defenders-nx",
+      "version": "v0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-lost-planet-3": {
+      "bytes": 205680528,
+      "repo": "ramonDias07/LP3-nx",
+      "version": "v0.5",
       "change": "unchanged",
       "health": "available"
     },
     "dark-call-of-duty-modern-warfare-3": {
+      "bytes": 389211565,
       "repo": "BanhMi93P/mw3-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
     "dark-hero-of-sparta": {
+      "bytes": 3723920,
       "repo": "iqbalriz/heroofsparta_nx",
       "version": "0.1.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-nba-street-v3": {
+      "bytes": 88508613,
+      "repo": "sBananz/nbastreet3",
+      "version": "v1.0.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-zombieville-usa": {
+      "bytes": 4221425,
       "repo": "simplePsyduck/ZombievilleUSA_nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-devil-may-cry-4-refrain": {
+      "bytes": 18661931,
       "repo": "JoaoDavi-201000/DMC4-Refrain-Switch",
       "version": "1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-wwe-2k14": {
+      "bytes": 51340989,
       "repo": "FOTLabs/wwe2k14-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
     "dark-import-tuner-challenge": {
+      "bytes": 77541233,
       "repo": "EN07Z/itc-nx",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-ftl-faster-than-light": {
+      "bytes": 8071518,
       "repo": "Thaolia/FasterThanLight-nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-mirror-s-edge": {
+      "bytes": 11168382,
       "repo": "etonedemid/mirrorsedge-nx",
       "version": "launcher-v1.5.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-modern-combat-sandstorm": {
+      "bytes": 47398255,
       "repo": "mzy1996/mc1_nx",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-psychonauts": {
-      "repo": "Ligux01/Psychonauts-nx",
-      "version": "v0.5.9",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-pivvot": {
+      "bytes": 4134999,
       "repo": "vipotaenko02/pivvot_nx",
       "version": "v0.9.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-psychonauts": {
+      "bytes": 48402488,
+      "repo": "Ligux01/Psychonauts-nx",
+      "version": "v0.5.9",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-dungeon-hunter": {
+      "bytes": 3717787,
       "repo": "iqbalriz/dungeonhunter_nx",
       "version": "0.1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-gears-of-war": {
+      "bytes": 72130043,
       "repo": "StevensND/Gears-NX",
       "version": "1.0.1",
       "change": "unchanged",
       "health": "available"
     },
     "dark-dungeon-hunter-2": {
+      "bytes": 4090210,
       "repo": "iqbalriz/dungeonhunter2_nx",
       "version": "0.1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-modern-combat-2-black-pegasus": {
-      "repo": "mzy1996/mc2bp_nx",
-      "version": "v1.0.0",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-sonic-sega-all-stars-racing": {
-      "repo": "ChanseyIsTheBest/ssasr-nx",
-      "version": "v1.0.2",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-sleeping-dogs": {
+      "bytes": 92968143,
       "repo": "BanhMi93P/sleeping-dogs-nx",
       "version": "v1.0.6",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-ilomilo": {
-      "repo": "ChanseyIsTheBest/ilomilo-nx",
+    "dark-sonic-sega-all-stars-racing": {
+      "bytes": 55903813,
+      "repo": "ChanseyIsTheBest/ssasr-nx",
+      "version": "v1.0.2",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-modern-combat-2-black-pegasus": {
+      "bytes": 93846146,
+      "repo": "mzy1996/mc2bp_nx",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-fable-ii": {
+      "bytes": 60210204,
       "repo": "Ad0ky/Fable-2-Recomp",
       "version": "V0.0.3_pre_alpha",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-ilomilo": {
+      "bytes": 51653553,
+      "repo": "ChanseyIsTheBest/ilomilo-nx",
+      "version": "v1.0.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-call-of-duty-advanced-warfare": {
+      "bytes": 506846,
       "repo": "yassinsolim/aw-nx",
       "version": "v0.3.5",
       "change": "unchanged",
       "health": "available"
     },
     "dark-resident-evil-outbreak": {
+      "bytes": 17118116,
       "repo": "alexyt2021es/REO-NX",
       "version": "1.0.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-tekken-6": {
-      "repo": "xsaja/tekken6-nx",
-      "version": "v2.0.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-timeshift": {
+      "bytes": 108804793,
       "repo": "Vasin228/timeshift-nx",
       "version": "p310-notel",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-tekken-6": {
+      "bytes": 65039160,
+      "repo": "xsaja/tekken6-nx",
+      "version": "v2.0.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-james-cameron-s-avatar": {
+      "bytes": 3723837,
       "repo": "iqbalriz/avatar_nx",
       "version": "0.1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-gangstar-miami-vindication": {
-      "repo": "iqbalriz/gangstarmiami_nx",
-      "version": "0.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-x-men-origins-wolverine-uncaged-edition": {
+      "bytes": 53575805,
       "repo": "ramonDias07/XMOW-nx",
       "version": "v1.1",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-gangstar-miami-vindication": {
+      "bytes": 3741996,
+      "repo": "iqbalriz/gangstarmiami_nx",
+      "version": "0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-dmc-devil-may-cry": {
+      "bytes": 228493947,
+      "repo": "BanhMi93P/dmc_devil-nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-ssx-3": {
+      "bytes": 67777212,
       "repo": "sBananz/SSX3NX",
       "version": "v1.2.2",
       "change": "unchanged",
       "health": "available"
     },
     "dark-metal-gear-rising-revengeance": {
+      "bytes": 65416096,
       "repo": "Spawnn-7/Mgrr-nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-dmc-devil-may-cry": {
-      "repo": "BanhMi93P/dmc_devil-nx",
-      "version": "v1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-return-to-castle-wolfenstein": {
-      "repo": "g-brrzzn/return-to-castle-nx",
-      "version": "v1.2.0",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-nba-street-vol-2": {
-      "repo": "sBananz/STREETV2-NX",
-      "version": "v1.2.5",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-poker-smash": {
+      "bytes": 82740785,
       "repo": "ChanseyIsTheBest/pokersmash-nx",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-nba-street-vol-2": {
+      "bytes": 66394309,
+      "repo": "sBananz/STREETV2-NX",
+      "version": "v1.2.5",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-return-to-castle-wolfenstein": {
+      "bytes": 4277605,
+      "repo": "g-brrzzn/return-to-castle-nx",
+      "version": "v1.2.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-harvest-moon-magical-melody": {
+      "bytes": 13207647,
       "repo": "zxkzxx/HMMMGC-NX",
       "version": "0.2.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-touhou-20-fossilized-wonders": {
+      "bytes": 11168678,
       "repo": "saekaze/th20-switch",
       "version": "v1.00a-r1",
       "change": "unchanged",
       "health": "available"
     },
     "dark-sonic-3d-blast": {
+      "bytes": 6337497,
       "repo": "simplePsyduck/OpenSpinDrift_nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-touhou-17-wily-beast-and-weakest-creature": {
+      "bytes": 9823633,
+      "repo": "saekaze/th17-switch",
+      "version": "v1.00b-r1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-max-payne-2-the-fall-of-max-payne": {
+      "bytes": 21938756,
       "repo": "maafeu/MPayne2-nx",
       "version": "v1.0.2",
       "change": "unchanged",
       "health": "available"
     },
     "dark-pokemon-pinball": {
+      "bytes": 525576,
       "repo": "Niecks90/pinball-nx",
       "version": "v0.2.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-touhou-17-wily-beast-and-weakest-creature": {
-      "repo": "saekaze/th17-switch",
-      "version": "v1.00b-r1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-twisted-metal-black": {
+      "bytes": 37255068,
       "repo": "alexyt2021es/TMB-NX",
       "version": "1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-sonic-dream-team": {
+      "bytes": 43469040,
       "repo": "Thorhax/SonicDreamTeam-NX",
       "version": "v1.10.3-r2",
       "change": "unchanged",
       "health": "available"
     },
     "dark-kid-icarus-uprising": {
+      "bytes": 7101993,
       "repo": "Angle-Brackets/UprisingRecompiled",
       "version": "v0.4.2",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-ridge-racer-6": {
+      "bytes": 49078910,
+      "repo": "ChanseyIsTheBest/rr6-nx",
+      "version": "v1.0.3.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-far-cry-3": {
+      "bytes": 83398091,
       "repo": "plv890/F-Cry3-NX",
       "version": "v1.6",
       "change": "unchanged",
       "health": "available"
     },
     "dark-phantasy-star-online-episode-i-ii-plus": {
+      "bytes": 18881191,
       "repo": "FurryLilManChild/PSOPlus-nx",
       "version": "PSOplus-nx-1.2.0",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-ridge-racer-6": {
-      "repo": "ChanseyIsTheBest/rr6-nx",
-      "version": "v1.0.3.1",
       "change": "unchanged",
       "health": "available"
     },
@@ -981,36 +1131,42 @@
       "health": "monitor-only"
     },
     "dark-sonic-all-stars-racing-transformed": {
+      "bytes": 81389024,
       "repo": "ChanseyIsTheBest/sasrt-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
     "dark-demon-s-souls": {
+      "bytes": 60642803,
       "repo": "plv890/dsouls-nx",
       "version": "v0.2",
       "change": "unchanged",
       "health": "available"
     },
     "dark-gravity-rush": {
+      "bytes": 61378235,
       "repo": "Electr0Whale/nx-gravityrush",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-knuckles-chaotix": {
+      "bytes": 22509732,
       "repo": "Thorhax/ChaotixRecompiled",
       "version": "v1.0.4",
       "change": "unchanged",
       "health": "available"
     },
     "dark-pro-evolution-soccer-6": {
+      "bytes": 77103329,
       "repo": "alexyt2021es/PES6-NX",
       "version": "1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-sonic-rush": {
+      "bytes": 21378637,
       "repo": "FurryLilManChild/SonicRush-nx",
       "version": "sonicrush-nx-0.5.0",
       "change": "unchanged",
@@ -1023,5 +1179,11 @@
     "failed": 0,
     "updated": 0,
     "removed": 0
+  },
+  "catalog": {
+    "ace-combat-6": {
+      "description": "Fly over Emmeria in Ace Combat 6. Intercept enemy aircraft, escort allies and support troops on the ground.",
+      "original": "A US Xbox 360 copy and Title Update 2 for your disc's Media ID. DLC is optional."
+    }
   }
 }
