@@ -20,7 +20,7 @@ $id=& $gh run list --repo $repo --workflow catalog.yml --limit 1 --json database
 & $gh run watch $id --repo $repo --exit-status
 $url="https://$owner.github.io/switch-ports-backend/releases.json"
 $result=Invoke-RestMethod $url
-if ($result.schema -ne 1 -or $result.report.total -ne 163) {throw 'Invalid public feed'}
+if ($result.schema -ne 1 -or $result.report.total -lt 163) {throw 'Invalid public feed'}
 $result.report
 $url
 

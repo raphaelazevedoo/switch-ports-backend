@@ -6,7 +6,7 @@ const port=ports.find(p=>p.id==="alien-shooter");
 const root="https://github.com/"+port.repo;
 const file="alien_shooter-nx-v1.1.zip";
 const asset={name:file,state:"uploaded",browser_download_url:root+"/releases/download/v1.1/"+file};
-const release={tag_name:"v1.1",published_at:"2025-01-01",draft:false,assets:[asset],html_url:root+"/releases/tag/v1.1"};
+const release={body:"Nintendo Switch 1",tag_name:"v1.1",published_at:"2025-01-01",draft:false,assets:[asset],html_url:root+"/releases/tag/v1.1"};
 const good=()=>new Response(null,{headers:{"content-type":"application/zip","content-length":"200"}});
 function fake(r=release,head=good){
   return async(url,opts)=>opts.method==="HEAD"?head(url,opts):Response.json([r]);
@@ -60,6 +60,19 @@ test("mutable latest tag cannot establish a newer version",async()=>{
 });
 test("plain archive with no platform evidence is held",async()=>{
   const p={...port,asset:"game.zip"};
-  const r={...release,assets:[{...asset,name:p.asset,browser_download_url:asset.browser_download_url.replace(file,p.asset)}]};
+  const r={...release,body:"",assets:[{...asset,name:p.asset,browser_download_url:asset.browser_download_url.replace(file,p.asset)}]};
   assert.equal((await scan([p],null,fake(r))).report.updated,0);
+});
+test("NX alone cannot confirm Switch 1",async()=>{
+  const data=await scan([port],null,fake({...release,body:"Nintendo Switch"}));
+  assert.equal(data.report.updated,0);
+});
+test("package size is the verified response length",async()=>{
+  assert.equal((await scan([port],null,fake())).status[port.id].bytes,200);
+});
+test("catalog rejects executable fields and unrelated artwork",()=>{
+  const check=require("./catalog-schema");
+  for(const item of [{installer:"https://example.com"},{cover:"https://example.com/icon.jpg"},{steps:[]}]){
+    assert.throws(()=>check({[port.id]:item},{[port.id]:port}));
+  }
 });

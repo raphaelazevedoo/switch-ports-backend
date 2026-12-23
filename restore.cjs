@@ -1,7 +1,8 @@
 const fs=require("node:fs");
 const assert=require("node:assert/strict");
 const old=require("./previous.json");
-const ports=require("./sources.json");
+const ports=require("./sources.json").concat(Object.entries(old.catalog||{}).filter(([,v])=>v.source).map(([id,v])=>({id,...v.source})));
+require("./catalog-schema")(old.catalog||{},old.status);
 const {validatedReleaseState}=require("./releases");
 assert.equal(old.schema,1);
 assert.deepEqual(validatedReleaseState(ports,old).entries,old.entries);
