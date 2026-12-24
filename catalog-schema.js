@@ -25,7 +25,18 @@ function checkCatalog(catalog, status) {
       if(!s||!["title","author","origin","genre","description","original","steps","added","cover"].every(k=>item[k])
          ||typeof item.requiresOriginal!=="boolean"||s.repo!==status[id].repo
          ||!/^[\w-]+\/[\w.-]+$/.test(s.repo)||!/^v?\d+(?:\.\d+){1,3}$/.test(s.version)
-         ||!/^[\w.-]+\.(zip|nro|7z)$/i.test(s.asset)||Object.keys(s).sort().join()!=="asset,repo,version")fail(id);
+         ||!/^[\w.-]+\.(zip|nro|7z)$/i.test(s.asset)||Object.keys(s).some(k=>!["asset","repo","version","additionalDownloads"].includes(k)))fail(id);
+      if("additionalDownloads" in s){
+        const parts=s.additionalDownloads, seen=new Set([s.asset.toLowerCase()]);
+        if(!Array.isArray(parts)||!parts.length||parts.length>9)fail(id);
+        for(const f of parts){
+          const name=typeof f?.url==="string"?f.url.split("/").pop():"";
+          if(!/^[\w.-]+\.(zip|7z|nro|bin)$/i.test(name)||seen.has(name.toLowerCase())
+            ||f.url!=="https://github.com/"+s.repo+"/releases/download/"+s.version+"/"+name
+            ||typeof f.label!=="string"||!f.label.trim()||f.label.length>100||Object.keys(f).length!==2)fail(id);
+          seen.add(name.toLowerCase());
+        }
+      }
     }
   }
 }

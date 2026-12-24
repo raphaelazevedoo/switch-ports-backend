@@ -76,3 +76,20 @@ test("catalog rejects executable fields and unrelated artwork",()=>{
     assert.throws(()=>check({[port.id]:item},{[port.id]:port}));
   }
 });
+test("multipart updates require every verified asset from the same tag",async()=>{
+ const p={...port,additionalDownloads:[{label:"Data",url:root+"/releases/download/"+port.version+"/data.bin"}]};
+ const part={...asset,name:"data.bin",size:200,browser_download_url:root+"/releases/download/v1.1/data.bin"};
+ const r={...release,assets:[asset,part]};
+ const result=await scan([p],null,fake(r));
+ assert.equal(result.entries[p.id].packages.length,1);
+ assert.equal(result.status[p.id].bytes,400);
+ for(const bad of [{size:201},{label:"Switch 2"},{browser_download_url:part.browser_download_url.replace("v1.1","v1.0")}]){
+  assert.equal((await scan([p],null,fake({...r,assets:[asset,{...part,...bad}]}))).report.updated,0);
+ }
+ assert.equal((await scan([p],null,fake(r,u=>u.endsWith(".bin")?new Response(null,{status:404}):good()))).report.updated,0);
+});
+test("negative or ambiguous generation evidence is insufficient",async()=>{
+ for(const body of ["Switch 1.2.3","Switch 1 is incompatible","Not tested on Switch 1","Switch 1 and Switch 2"]){
+  assert.equal((await scan([port],null,fake({...release,body}))).report.updated,0);
+ }
+});

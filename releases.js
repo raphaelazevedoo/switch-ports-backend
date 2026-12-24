@@ -212,7 +212,7 @@ async function fetchPortReleases(port, releaseCache, fetcher) {
     assets: gitlab
       ? (release.assets?.links || []).map((link) => ({ name: link.name, url: link.direct_asset_url || link.url }))
       : (release.assets || []).filter((asset) => asset.state === "uploaded")
-        .map((asset) => ({ name: asset.name, label: asset.label, url: asset.browser_download_url })),
+        .map((asset) => ({ name: asset.name, label: asset.label, assetId:asset.id, declaredSize:asset.size, url: asset.browser_download_url })),
   }));
 }
 
