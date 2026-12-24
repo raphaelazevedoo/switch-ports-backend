@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-24T13:59:41.359Z",
+  "updatedAt": "2026-12-24T17:55:10.906Z",
   "entries": {
     "spongebob-plankton": {
       "version": "v1.0.1",
@@ -35,31 +35,51 @@
       "downloadUrl": "https://github.com/iqbalriz/kanelynch-nx/releases/download/v1.0.2/kanelynch-nx.nro",
       "releaseUrl": "https://github.com/iqbalriz/kanelynch-nx/releases/tag/v1.0.2",
       "packages": []
+    },
+    "dark-test-drive-unlimited": {
+      "version": "v0.2.2",
+      "asset": "tdu-nx.nro",
+      "downloadUrl": "https://github.com/cellux1002/TDU-nx/releases/download/v0.2.2/tdu-nx.nro",
+      "releaseUrl": "https://github.com/cellux1002/TDU-nx/releases/tag/v0.2.2",
+      "packages": []
     }
   },
   "status": {
-    "ace-combat-6": {
-      "bytes": 37196404,
-      "repo": "Wivi2013/gracemeria-nx",
-      "version": "1.0.3",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "alien-shooter": {
-      "bytes": 2714522,
-      "repo": "BanhMi93P/alien-shooter-nx",
-      "version": "v1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "ben-10": {
+      "fileCount": 1,
       "bytes": 27292215,
       "repo": "LaLemniscata/ben10-nx",
       "version": "v1.1.4",
       "change": "unchanged",
       "health": "available"
     },
+    "alien-shooter": {
+      "fileCount": 1,
+      "bytes": 2714522,
+      "repo": "BanhMi93P/alien-shooter-nx",
+      "version": "v1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "ace-combat-6": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 37196404,
+      "repo": "Wivi2013/gracemeria-nx",
+      "version": "1.0.3",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "fear-2": {
+      "fileCount": 1,
+      "bytes": 27206987,
+      "repo": "ipungsx/fear2X360-Port-Switch",
+      "version": "v0.13.10",
+      "change": "unchanged",
+      "health": "available"
+    },
     "counter-strike-source": {
+      "fileCount": 1,
       "bytes": 20585787,
       "repo": "NaGaa95/css_nx",
       "version": "1.0.3",
@@ -67,76 +87,79 @@
       "health": "available"
     },
     "gta-san-andreas": {
+      "fileCount": 1,
       "bytes": 6302181,
       "repo": "Holymagi/CarlNX",
       "version": "v0.7.0",
       "change": "unchanged",
       "health": "available"
     },
-    "fear-2": {
-      "bytes": 27206987,
-      "repo": "ipungsx/fear2X360-Port-Switch",
-      "version": "v0.13.10",
-      "change": "unchanged",
-      "health": "available"
-    },
     "heroes-lore-3": {
+      "fileCount": 1,
       "bytes": 56041285,
       "repo": "davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia",
       "version": "v1.0.10",
       "change": "unchanged",
       "health": "available"
     },
-    "heroes-lore-zero": {
-      "bytes": 88133443,
-      "repo": "davidkalil10/Heroes-Lore-Zero-Recomp",
-      "version": "v1.0.19",
-      "change": "unchanged",
-      "health": "available"
-    },
     "heroes-lore-2": {
+      "fileCount": 1,
       "bytes": 69034336,
       "repo": "davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
       "version": "v0.2.19",
       "change": "unchanged",
       "health": "available"
     },
-    "lost-planet-2": {
-      "bytes": 52424224,
-      "repo": "ramonDias07/LP2-nx",
-      "version": "v1.0.2",
+    "heroes-lore-zero": {
+      "fileCount": 1,
+      "bytes": 88133443,
+      "repo": "davidkalil10/Heroes-Lore-Zero-Recomp",
+      "version": "v1.0.19",
       "change": "unchanged",
       "health": "available"
     },
     "injustice": {
+      "fileCount": 1,
       "bytes": 124172986,
       "repo": "FelipheStival/injustice-nx",
       "version": "v0.0.5",
       "change": "unchanged",
       "health": "available"
     },
+    "lost-planet-2": {
+      "fileCount": 1,
+      "bytes": 52424224,
+      "repo": "ramonDias07/LP2-nx",
+      "version": "v1.0.2",
+      "change": "unchanged",
+      "health": "available"
+    },
     "heroes-lore-5": {
+      "fileCount": 1,
       "bytes": 33859587,
       "repo": "davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp",
       "version": "v1.1.6",
       "change": "unchanged",
       "health": "available"
     },
-    "splinter-cell-conviction": {
-      "bytes": 3316334,
-      "repo": "iqbalriz/splintercell_nx",
-      "version": "0.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "sonic-2006": {
+      "fileCount": 1,
       "bytes": 61419106,
       "repo": "ChanseyIsTheBest/MarathonRecomp-NX",
       "version": "1.0.3",
       "change": "unchanged",
       "health": "available"
     },
+    "splinter-cell-conviction": {
+      "fileCount": 1,
+      "bytes": 3316334,
+      "repo": "iqbalriz/splintercell_nx",
+      "version": "0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "senran-kagura": {
+      "fileCount": 1,
       "bytes": 86147412,
       "repo": "roger719/EstivalRecomp",
       "version": "v0.2-switch",
@@ -144,90 +167,113 @@
       "health": "available"
     },
     "tenchu-z": {
+      "fileCount": 1,
       "bytes": 15979329,
       "repo": "ipungsx/tenchuZx360-Port-Switch",
       "version": "v0.5.2-fix2",
       "change": "unchanged",
       "health": "available"
     },
-    "amazing-spider-man": {
-      "bytes": 180545881,
-      "repo": "daitama/re_tasm-nx",
-      "version": "v1.0.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "spongebob-plankton": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 71805998,
       "repo": "iqbalriz/spongebob-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
-    "doom-3": {
-      "bytes": 6667961,
-      "repo": "fgsfdsfgs/dhewm3",
-      "version": "v0.1.0_nx",
+    "amazing-spider-man": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 180545881,
+      "repo": "daitama/re_tasm-nx",
+      "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "the-evil-within": {
+      "fileCount": 1,
       "bytes": 158508727,
       "repo": "BanhMi93P/evil_within-nx",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
+    "doom-3": {
+      "fileCount": 1,
+      "bytes": 6667961,
+      "repo": "fgsfdsfgs/dhewm3",
+      "version": "v0.1.0_nx",
+      "change": "unchanged",
+      "health": "available"
+    },
     "diablo": {
+      "fileCount": 1,
       "bytes": 20887823,
       "repo": "diasurgical/DevilutionX",
       "version": "1.5.5",
       "change": "unchanged",
       "health": "available"
     },
-    "quake-3": {
-      "bytes": 4653619,
-      "repo": "fgsfdsfgs/ioq3",
-      "version": "v0.3.0-nx",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "openttd": {
-      "bytes": 75685473,
-      "repo": "rsn8887/openttd",
-      "version": "v1.07-switch",
-      "change": "unchanged",
-      "health": "available"
-    },
     "tomb-raider": {
+      "fileCount": 1,
       "bytes": 2874740,
       "repo": "XProger/OpenLara",
       "version": "latest",
       "change": "unchanged",
       "health": "available"
     },
-    "nfs-underground-2": {
-      "bytes": 16612282,
-      "repo": "antoxa2584x/nfsu2-sw",
-      "version": "v0.6.0",
+    "openttd": {
+      "fileCount": 1,
+      "bytes": 75685473,
+      "repo": "rsn8887/openttd",
+      "version": "v1.07-switch",
       "change": "unchanged",
       "health": "available"
     },
-    "flatout-2": {
-      "bytes": 12874564,
-      "repo": "antoxa2584x/flatout2-sw",
-      "version": "v0.2.1",
+    "quake-3": {
+      "fileCount": 1,
+      "bytes": 4653619,
+      "repo": "fgsfdsfgs/ioq3",
+      "version": "v0.3.0-nx",
       "change": "unchanged",
       "health": "available"
     },
     "sonic-robo-blast-2": {
+      "fileCount": 1,
       "bytes": 149986693,
       "repo": "P-AS/srb2-switch",
       "version": "v2.2.13",
       "change": "unchanged",
       "health": "available"
     },
+    "flatout-2": {
+      "fileCount": 1,
+      "bytes": 12874564,
+      "repo": "antoxa2584x/flatout2-sw",
+      "version": "v0.2.1",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "nfs-underground-2": {
+      "fileCount": 1,
+      "bytes": 16612282,
+      "repo": "antoxa2584x/nfsu2-sw",
+      "version": "v0.6.0",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "zelda-phantom-hourglass": {
+      "fileCount": 1,
+      "bytes": 44042309,
+      "repo": "Eladerino/phantom-tracks-nx",
+      "version": "v0.2.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "mario-kart-ds": {
+      "fileCount": 1,
       "bytes": 19157463,
       "repo": "xflipperkast/MKDS_RE_NX",
       "version": "v1.0.3",
@@ -235,20 +281,15 @@
       "health": "available"
     },
     "zelda-ocarina-of-time": {
+      "fileCount": 1,
       "bytes": 20917436,
       "repo": "timschneeb/Shipwright-Switch",
       "version": "9.3.3-nx1",
       "change": "unchanged",
       "health": "available"
     },
-    "zelda-phantom-hourglass": {
-      "bytes": 44042309,
-      "repo": "Eladerino/phantom-tracks-nx",
-      "version": "v0.2.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "f-zero-gx": {
+      "fileCount": 1,
       "bytes": 6459402,
       "repo": "Thaolia/FZeroGX-nx",
       "version": "v0.1.0-rc1",
@@ -256,6 +297,7 @@
       "health": "available"
     },
     "space-station-silicon-valley": {
+      "fileCount": 1,
       "bytes": 13194906,
       "repo": "Hellsing/sssv-nx",
       "version": "v1.1.0",
@@ -263,6 +305,7 @@
       "health": "available"
     },
     "super-mario-3d-land": {
+      "fileCount": 1,
       "bytes": 40306202,
       "repo": "Thorhax/sm3dl-nx",
       "version": "v1.0.1",
@@ -270,12 +313,15 @@
       "health": "available"
     },
     "dark-wwe-smackdown-here-comes-the-pain": {
+      "installer": "available",
+      "fileCount": 1,
       "repo": "youlaX/hctp-nx",
       "version": "Instalador web",
       "change": "unchanged",
       "health": "monitor-only"
     },
     "dark-gravity-defied": {
+      "fileCount": 1,
       "bytes": 9918777,
       "repo": "The1Day/gravity-defied-nx",
       "version": "v0.1.0",
@@ -283,6 +329,8 @@
       "health": "available"
     },
     "dark-dragon-ball-z-burst-limit": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 21341441,
       "repo": "alexyt2021es/DBZBL-NX",
       "version": "1.0",
@@ -290,33 +338,40 @@
       "health": "available"
     },
     "dark-driver-san-francisco": {
+      "fileCount": 1,
       "bytes": 37696502,
       "repo": "YottaImoto/DRVSF-NX",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-mega-man-w": {
-      "bytes": 18146310,
-      "repo": "Vroccolli/mega-man-w-switch-homebrew",
-      "version": "v0.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-road-rash-jailbreak": {
+      "fileCount": 1,
       "bytes": 3208220,
       "repo": "toxicUnicorn/roadrash-jailbreak-decomp",
       "version": "v0.6.1-beta",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-mega-man-w": {
+      "fileCount": 1,
+      "bytes": 18146310,
+      "repo": "Vroccolli/mega-man-w-switch-homebrew",
+      "version": "v0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-devil-may-cry-4": {
+      "installer": "available",
+      "fileCount": 1,
       "repo": "jetstrike94/devilmc-nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "monitor-only"
     },
     "dark-transformers-the-game": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 72177916,
       "repo": "iqbalriz/transformers-nx",
       "version": "v1.4.0",
@@ -324,20 +379,16 @@
       "health": "available"
     },
     "dark-ssx-on-tour": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 69834949,
       "repo": "sBananz/SSXOnTourNX",
       "version": "v0.9.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-burnout-revenge": {
-      "bytes": 59086890,
-      "repo": "JediSolar1/burnout-nx",
-      "version": "release-0.1.1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-bully-anniversary-edition": {
+      "fileCount": 1,
       "bytes": 63393482,
       "repo": "wiredlainn/Bully-NX",
       "version": "v1.0.1",
@@ -345,33 +396,48 @@
       "health": "available"
     },
     "dark-wwe-all-stars": {
+      "fileCount": 1,
       "bytes": 46605448,
       "repo": "kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-burnout-revenge": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 59086890,
+      "repo": "JediSolar1/burnout-nx",
+      "version": "release-0.1.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-marvel-ultimate-alliance-2": {
+      "installer": "available",
+      "fileCount": 1,
       "repo": "FurryLilManChild/MUA2-nx",
       "version": "MUA2-NX-0.5.0",
       "change": "unchanged",
       "health": "monitor-only"
     },
-    "dark-warhammer-40-000-space-marine": {
-      "bytes": 62015742,
-      "repo": "BanhMi93P/spacemarine-nx",
-      "version": "v1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-mega-man-x-dive-offline": {
+      "fileCount": 1,
       "bytes": 6320531,
       "repo": "NaGaa95/xdive_nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-warhammer-40-000-space-marine": {
+      "fileCount": 1,
+      "bytes": 62015742,
+      "repo": "BanhMi93P/spacemarine-nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-scarface-the-world-is-yours": {
+      "fileCount": 1,
       "bytes": 34541565,
       "repo": "VadimVF2312/scarface-nx",
       "version": "v0.1.0",
@@ -379,6 +445,7 @@
       "health": "available"
     },
     "dark-mega-man-regeared-up": {
+      "fileCount": 1,
       "bytes": 6045380,
       "repo": "slashieeee/megamangg_nx",
       "version": "v0.3.4",
@@ -386,48 +453,56 @@
       "health": "available"
     },
     "dark-test-drive-unlimited": {
-      "bytes": 32031791,
+      "fileCount": 1,
+      "bytes": 32285743,
       "repo": "cellux1002/TDU-nx",
-      "version": "v0.2.1",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-phigros": {
-      "bytes": 6641422,
-      "repo": "ChanseyIsTheBest/phigros_nx",
-      "version": "1.0.3",
-      "change": "unchanged",
+      "version": "v0.2.2",
+      "change": "updated",
       "health": "available"
     },
     "dark-el-chavo-kart": {
+      "fileCount": 1,
       "bytes": 50639349,
       "repo": "FelipheStival/chaves-kart-nx",
       "version": "0.0.4",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-phigros": {
+      "fileCount": 1,
+      "bytes": 6641422,
+      "repo": "ChanseyIsTheBest/phigros_nx",
+      "version": "1.0.3",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-pro-evolution-soccer-2013": {
+      "fileCount": 1,
       "bytes": 94204279,
       "repo": "Ibnuard/pes13_nx",
       "version": "v0.4.2",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-halo-2": {
-      "bytes": 125440,
-      "repo": "dukeflywalker/h2nx",
-      "version": "v1.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-the-sims": {
+      "fileCount": 1,
       "bytes": 4545853,
       "repo": "Reyanon/VitaSim-NX",
       "version": "v1.3.1",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-halo-2": {
+      "fileCount": 1,
+      "bytes": 125440,
+      "repo": "dukeflywalker/h2nx",
+      "version": "v1.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-dragon-ball-z-infinite-world": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 21065928,
       "repo": "alexyt2021es/DBZIW-NX",
       "version": "1.2.1",
@@ -435,48 +510,64 @@
       "health": "available"
     },
     "dark-crash-bash": {
+      "fileCount": 1,
       "bytes": 1784834,
       "repo": "alexyt2021es/CrashBash-NX",
       "version": "1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-project-gotham-racing-4": {
-      "bytes": 117116248,
-      "repo": "ChanseyIsTheBest/pgr4-nx",
-      "version": "v1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-spider-man-edge-of-time": {
+      "fileCount": 1,
       "bytes": 524996249,
       "repo": "boraeskicioglu/edge_of_time_nx",
       "version": "1.0.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-project-gotham-racing-4": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 117116248,
+      "repo": "ChanseyIsTheBest/pgr4-nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-world-of-demons": {
+      "fileCount": 1,
       "bytes": 7934220,
       "repo": "BanhMi93P/wod-nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-watch-dogs": {
-      "bytes": 349917629,
-      "repo": "BanhMi93P/watchdogs-nx",
-      "version": "v1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-quadropus-rampage": {
+      "fileCount": 1,
       "bytes": 5232397,
       "repo": "hazevauks/quadropusrampage_nx",
       "version": "v0.1.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-watch-dogs": {
+      "fileCount": 1,
+      "bytes": 349917629,
+      "repo": "BanhMi93P/watchdogs-nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-the-dishwasher-vampire-smile": {
+      "fileCount": 1,
+      "bytes": 159065137,
+      "repo": "youlaX/xna360-nx",
+      "version": "v0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-gambonanza": {
+      "fileCount": 1,
       "bytes": 2587517,
       "repo": "lucarchives/Gambonanza-NX",
       "version": "v1.1.6",
@@ -484,20 +575,23 @@
       "health": "available"
     },
     "dark-miside": {
+      "fileCount": 1,
       "bytes": 7487809,
       "repo": "BanhMi93P/miside-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-the-dishwasher-vampire-smile": {
-      "bytes": 159065137,
-      "repo": "youlaX/xna360-nx",
-      "version": "v0.1.0",
+    "dark-castlevania-the-adventure-rebirth": {
+      "fileCount": 1,
+      "bytes": 8223377,
+      "repo": "sodasoba1/castlevania-rebirth-recomp-switch",
+      "version": "v0.2.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-need-for-speed-most-wanted-2012": {
+      "fileCount": 1,
       "bytes": 5107662,
       "repo": "SantiBros/NFSMostWanted2012-Android-Switch",
       "version": "v0.4.0",
@@ -505,103 +599,125 @@
       "health": "available"
     },
     "dark-n": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 52935463,
       "repo": "JediSolar1/N_PLUS-NX",
       "version": "release-0.1.3",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-castlevania-the-adventure-rebirth": {
-      "bytes": 8223377,
-      "repo": "sodasoba1/castlevania-rebirth-recomp-switch",
-      "version": "v0.2.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-metal-gear-solid-v-the-phantom-pain": {
+      "installer": "available",
+      "fileCount": 1,
       "repo": "davidwstt/mgsv-recomp",
       "version": "Instalador web",
       "change": "unchanged",
       "health": "monitor-only"
     },
-    "dark-fuzion-frenzy": {
-      "bytes": 49546547,
-      "repo": "brendongl/fuzionfrenzy-nx",
-      "version": "v0.1.4",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-gran-turismo-4": {
+      "fileCount": 1,
       "bytes": 22421291,
       "repo": "MicleaChristian/GT4-revisited",
       "version": "switch-specii-v1.2",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-lego-the-lord-of-the-rings": {
-      "bytes": 36695020,
-      "repo": "g-brrzzn/lego-lord-of-the-rings-nx",
-      "version": "v0.2.1",
+    "dark-fuzion-frenzy": {
+      "fileCount": 1,
+      "bytes": 49546547,
+      "repo": "brendongl/fuzionfrenzy-nx",
+      "version": "v0.1.4",
       "change": "unchanged",
       "health": "available"
     },
     "dark-kung-fu-chaos": {
+      "fileCount": 1,
       "bytes": 3294024,
       "repo": "OutlastCode/Kung-Fu-Chaos-SwitchPort",
       "version": "v0.6.3",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-lego-the-lord-of-the-rings": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 36695020,
+      "repo": "g-brrzzn/lego-lord-of-the-rings-nx",
+      "version": "v0.2.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-nfl-street-2": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 62643741,
       "repo": "sBananz/nflstreet2",
       "version": "v0.9.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-fifa-street": {
-      "bytes": 33813716,
-      "repo": "xsaja/street-nx",
-      "version": "v0.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-prototype": {
-      "bytes": 98629835,
-      "repo": "lemasterxar5/blacklight_reswitch",
-      "version": "1.2.1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-crash-team-racing": {
+      "fileCount": 1,
       "bytes": 1519472,
       "repo": "alexyt2021es/CTR-NX",
       "version": "1.1",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-prototype": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 98629835,
+      "repo": "lemasterxar5/blacklight_reswitch",
+      "version": "1.2.1",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-fifa-street": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 33813716,
+      "repo": "xsaja/street-nx",
+      "version": "v0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-psi-ops-the-mindgate-conspiracy": {
+      "fileCount": 1,
       "bytes": 26912447,
       "repo": "ModSeS/Psi-Ops-Switch",
       "version": "v0.1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-fallout-new-vegas": {
-      "bytes": 44779713,
-      "repo": "CypherNoodle/FNV-NX",
-      "version": "v1.3",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-yu-gi-oh-forbidden-memories": {
+      "fileCount": 1,
       "bytes": 17942054,
       "repo": "Hellsing/yugiohfmr-nx",
       "version": "v0.3.1.2",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-fallout-new-vegas": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 44779713,
+      "repo": "CypherNoodle/FNV-NX",
+      "version": "v1.3",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-gangstar-west-coast-hustle": {
+      "fileCount": 1,
+      "bytes": 3726561,
+      "repo": "iqbalriz/gangstarwch_nx",
+      "version": "0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-diablo-hellfire": {
+      "fileCount": 1,
       "bytes": 20887823,
       "repo": "diasurgical/DevilutionX",
       "version": "1.5.5",
@@ -609,74 +725,80 @@
       "health": "available"
     },
     "dark-9dragons-cuu-long-tranh-ba": {
+      "fileCount": 4,
       "bytes": 4479336613,
       "repo": "BanhMi93P/9dragons-nx",
       "version": "v1.0.8",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-gangstar-west-coast-hustle": {
-      "bytes": 3726561,
-      "repo": "iqbalriz/gangstarwch_nx",
-      "version": "0.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-kane-lynch-dead-men": {
-      "bytes": 80325459,
-      "repo": "iqbalriz/kanelynch-nx",
-      "version": "v1.0.2",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-fallout-3": {
-      "bytes": 49281576,
-      "repo": "YottaImoto/F3NX",
-      "version": "v1.0.4",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-fight-night-champion": {
+      "fileCount": 1,
       "bytes": 134879152,
       "repo": "berio23/FightingNX",
       "version": "tools-2",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-fallout-3": {
+      "fileCount": 1,
+      "bytes": 49281576,
+      "repo": "YottaImoto/F3NX",
+      "version": "v1.0.4",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-kane-lynch-dead-men": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 80325459,
+      "repo": "iqbalriz/kanelynch-nx",
+      "version": "v1.0.2",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-barnyard": {
+      "installer": "available",
+      "fileCount": 1,
       "repo": "JohnJames29/Barnyard-NX",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "monitor-only"
     },
     "dark-to-heart": {
+      "fileCount": 1,
+      "bytes": 7047454,
       "repo": "760194962/toheart-nx",
       "version": "nightly",
       "change": "unchanged",
-      "health": "monitor-only"
+      "health": "available"
     },
     "dark-secret-of-evermore": {
+      "fileCount": 1,
       "bytes": 11380231,
       "repo": "Thorhax/SecretOfEvermore-NX",
       "version": "v1.1.2",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-angry-birds-star-wars": {
-      "bytes": 3100478,
-      "repo": "aks796/abstarwars_nx",
-      "version": "1.0.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-angry-birds-rio": {
+      "fileCount": 1,
       "bytes": 3078414,
       "repo": "aks796/abrio_nx",
       "version": "1.0.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-angry-birds-star-wars": {
+      "fileCount": 1,
+      "bytes": 3100478,
+      "repo": "aks796/abstarwars_nx",
+      "version": "1.0.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-angry-birds-seasons": {
+      "fileCount": 1,
       "bytes": 3124958,
       "repo": "aks796/abseasons_nx",
       "version": "1.0.0",
@@ -684,27 +806,39 @@
       "health": "available"
     },
     "dark-colin-mcrae-rally-2-0": {
+      "fileCount": 1,
       "bytes": 4891076,
       "repo": "kenowall/ColinMcRaeRally2.0-SWITCH",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-rainbow-six-shadow-vanguard": {
-      "bytes": 6035942,
-      "repo": "mzy1996/rainbowsix_shadow_vanguard_nx",
-      "version": "v1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-rainbow-six-vegas": {
+      "fileCount": 1,
       "bytes": 58261220,
       "repo": "ipungsx/TCRSVx360-Port-Switch",
       "version": "0.1.4",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-rainbow-six-shadow-vanguard": {
+      "fileCount": 1,
+      "bytes": 6035942,
+      "repo": "mzy1996/rainbowsix_shadow_vanguard_nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-rainbow-six-vegas-2": {
+      "fileCount": 1,
+      "bytes": 53526420,
+      "repo": "ipungsx/TCRSV2x360-Port-Switch",
+      "version": "v0.1.21",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-magic-the-gathering-duels-of-the-planeswalkers-2015": {
+      "fileCount": 1,
       "bytes": 7611344,
       "repo": "IgnacioLeivaP/m15-nx",
       "version": "v1.1.1",
@@ -712,132 +846,137 @@
       "health": "available"
     },
     "dark-prince-of-persia-the-sands-of-time": {
+      "fileCount": 1,
       "bytes": 35938897,
       "repo": "barelyagamer/rePOP-Switch",
       "version": "v1.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-rainbow-six-vegas-2": {
-      "bytes": 53526420,
-      "repo": "ipungsx/TCRSV2x360-Port-Switch",
-      "version": "v0.1.21",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-the-elder-scrolls-iv-oblivion": {
-      "bytes": 161134739,
-      "repo": "nxoblivion/NXOblivion",
-      "version": "v0.1.23",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-magic-the-gathering-duels-of-the-planeswalkers-2014": {
-      "bytes": 7607168,
-      "repo": "IgnacioLeivaP/m14-nx",
-      "version": "v1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-scooby-doo-night-of-100-frights": {
+      "fileCount": 1,
       "bytes": 10491058,
       "repo": "matthewperiut/night100",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-magic-the-gathering-duels-of-the-planeswalkers-2014": {
+      "fileCount": 1,
+      "bytes": 7607168,
+      "repo": "IgnacioLeivaP/m14-nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-the-elder-scrolls-iv-oblivion": {
+      "fileCount": 1,
+      "bytes": 161134739,
+      "repo": "nxoblivion/NXOblivion",
+      "version": "v0.1.23",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-final-fantasy-xiii-2": {
+      "fileCount": 1,
       "bytes": 47835460,
       "repo": "recomp-nx/fnxf_xiii-2",
       "version": "1.0.2",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-madagascar-escape-2-africa": {
-      "bytes": 103746268,
-      "repo": "JohnJames29/ME2A-NX",
-      "version": "v1.0.2",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-dark-souls-ii-scholar-of-the-first-sin": {
+      "fileCount": 1,
       "bytes": 41913371,
       "repo": "liartes/ds2-nx",
       "version": "0.0.7",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-project-gotham-racing-3": {
-      "bytes": 56889530,
-      "repo": "ChanseyIsTheBest/pgr3-nx",
-      "version": "v1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-sonic-pocket-adventure": {
-      "bytes": 3109996,
-      "repo": "boraeskicioglu/sonic-pocket-redux-nx",
-      "version": "0.1.1",
+    "dark-madagascar-escape-2-africa": {
+      "fileCount": 2,
+      "bytes": 103746268,
+      "repo": "JohnJames29/ME2A-NX",
+      "version": "v1.0.2",
       "change": "unchanged",
       "health": "available"
     },
     "dark-adventure-time-card-wars-kingdom": {
+      "fileCount": 1,
       "bytes": 20024004,
       "repo": "simplePsyduck/cwkingdom_nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-sonic-pocket-adventure": {
+      "fileCount": 1,
+      "bytes": 3109996,
+      "repo": "boraeskicioglu/sonic-pocket-redux-nx",
+      "version": "0.1.1",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-project-gotham-racing-3": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 56889530,
+      "repo": "ChanseyIsTheBest/pgr3-nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-dungeon-defenders": {
+      "fileCount": 1,
       "bytes": 85392142,
       "repo": "Zumoly/dungeon-defenders-nx",
       "version": "v0.1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-n-o-v-a-near-orbit-vanguard-alliance": {
-      "bytes": 29299060,
-      "repo": "mzy1996/nova_nx",
-      "version": "v1.0.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-lost-planet-3": {
+      "fileCount": 2,
       "bytes": 205680528,
       "repo": "ramonDias07/LP3-nx",
       "version": "v0.5",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-call-of-duty-modern-warfare-3": {
-      "bytes": 389211565,
-      "repo": "BanhMi93P/mw3-nx",
-      "version": "v1.0.1",
+    "dark-n-o-v-a-near-orbit-vanguard-alliance": {
+      "fileCount": 1,
+      "bytes": 29299060,
+      "repo": "mzy1996/nova_nx",
+      "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-hero-of-sparta": {
+      "fileCount": 1,
       "bytes": 3723920,
       "repo": "iqbalriz/heroofsparta_nx",
       "version": "0.1.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-call-of-duty-modern-warfare-3": {
+      "fileCount": 1,
+      "bytes": 389211565,
+      "repo": "BanhMi93P/mw3-nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-nba-street-v3": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 88508613,
       "repo": "sBananz/nbastreet3",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-wwe-2k14": {
-      "bytes": 51340989,
-      "repo": "FOTLabs/wwe2k14-nx",
-      "version": "v1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-devil-may-cry-4-refrain": {
+      "fileCount": 1,
       "bytes": 18661931,
       "repo": "JoaoDavi-201000/DMC4-Refrain-Switch",
       "version": "1.0.0",
@@ -845,76 +984,98 @@
       "health": "available"
     },
     "dark-zombieville-usa": {
+      "fileCount": 1,
       "bytes": 4221425,
       "repo": "simplePsyduck/ZombievilleUSA_nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-wwe-2k14": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 51340989,
+      "repo": "FOTLabs/wwe2k14-nx",
+      "version": "v1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-mirror-s-edge": {
+      "fileCount": 1,
       "bytes": 11168382,
       "repo": "etonedemid/mirrorsedge-nx",
       "version": "launcher-v1.5.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-import-tuner-challenge": {
-      "bytes": 77541233,
-      "repo": "EN07Z/itc-nx",
-      "version": "v1.0.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-ftl-faster-than-light": {
+      "fileCount": 1,
       "bytes": 8071518,
       "repo": "Thaolia/FasterThanLight-nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-modern-combat-sandstorm": {
-      "bytes": 47398255,
-      "repo": "mzy1996/mc1_nx",
+    "dark-import-tuner-challenge": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 77541233,
+      "repo": "EN07Z/itc-nx",
       "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-pivvot": {
+      "fileCount": 1,
       "bytes": 4134999,
       "repo": "vipotaenko02/pivvot_nx",
       "version": "v0.9.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-modern-combat-sandstorm": {
+      "fileCount": 1,
+      "bytes": 47398255,
+      "repo": "mzy1996/mc1_nx",
+      "version": "v1.0.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-psychonauts": {
+      "fileCount": 1,
       "bytes": 48402488,
       "repo": "Ligux01/Psychonauts-nx",
       "version": "v0.5.9",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-gears-of-war": {
-      "bytes": 72130043,
-      "repo": "StevensND/Gears-NX",
-      "version": "1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-dungeon-hunter": {
-      "bytes": 3717787,
-      "repo": "iqbalriz/dungeonhunter_nx",
-      "version": "0.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-dungeon-hunter-2": {
+      "fileCount": 1,
       "bytes": 4090210,
       "repo": "iqbalriz/dungeonhunter2_nx",
       "version": "0.1.0",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-dungeon-hunter": {
+      "fileCount": 1,
+      "bytes": 3717787,
+      "repo": "iqbalriz/dungeonhunter_nx",
+      "version": "0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-gears-of-war": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 72130043,
+      "repo": "StevensND/Gears-NX",
+      "version": "1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-modern-combat-2-black-pegasus": {
+      "fileCount": 1,
       "bytes": 93846146,
       "repo": "mzy1996/mc2bp_nx",
       "version": "v1.0.0",
@@ -922,6 +1083,8 @@
       "health": "available"
     },
     "dark-sonic-sega-all-stars-racing": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 55903813,
       "repo": "ChanseyIsTheBest/ssasr-nx",
       "version": "v1.0.2",
@@ -929,6 +1092,7 @@
       "health": "available"
     },
     "dark-sleeping-dogs": {
+      "fileCount": 1,
       "bytes": 92968143,
       "repo": "BanhMi93P/sleeping-dogs-nx",
       "version": "v1.0.6",
@@ -936,48 +1100,65 @@
       "health": "available"
     },
     "dark-fable-ii": {
+      "fileCount": 1,
       "bytes": 60210204,
       "repo": "Ad0ky/Fable-2-Recomp",
       "version": "V0.0.3_pre_alpha",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-ilomilo": {
-      "bytes": 51653553,
-      "repo": "ChanseyIsTheBest/ilomilo-nx",
-      "version": "v1.0.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-call-of-duty-advanced-warfare": {
+      "fileCount": 1,
       "bytes": 506846,
       "repo": "yassinsolim/aw-nx",
       "version": "v0.3.5",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-resident-evil-outbreak": {
-      "bytes": 17118116,
-      "repo": "alexyt2021es/REO-NX",
-      "version": "1.0.1",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-tekken-6": {
-      "bytes": 65039160,
-      "repo": "xsaja/tekken6-nx",
-      "version": "v2.0.0",
+    "dark-ilomilo": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 51653553,
+      "repo": "ChanseyIsTheBest/ilomilo-nx",
+      "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-timeshift": {
+      "fileCount": 1,
       "bytes": 108804793,
       "repo": "Vasin228/timeshift-nx",
       "version": "p310-notel",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-tekken-6": {
+      "fileCount": 1,
+      "bytes": 65039160,
+      "repo": "xsaja/tekken6-nx",
+      "version": "v2.0.0",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-resident-evil-outbreak": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 17118116,
+      "repo": "alexyt2021es/REO-NX",
+      "version": "1.0.1",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-james-cameron-s-avatar": {
+      "fileCount": 1,
+      "bytes": 3723837,
+      "repo": "iqbalriz/avatar_nx",
+      "version": "0.1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-gangstar-miami-vindication": {
+      "fileCount": 1,
       "bytes": 3741996,
       "repo": "iqbalriz/gangstarmiami_nx",
       "version": "0.1.0",
@@ -985,20 +1166,15 @@
       "health": "available"
     },
     "dark-x-men-origins-wolverine-uncaged-edition": {
+      "fileCount": 2,
       "bytes": 53575805,
       "repo": "ramonDias07/XMOW-nx",
       "version": "v1.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-james-cameron-s-avatar": {
-      "bytes": 3723837,
-      "repo": "iqbalriz/avatar_nx",
-      "version": "0.1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-dmc-devil-may-cry": {
+      "fileCount": 1,
       "bytes": 228493947,
       "repo": "BanhMi93P/dmc_devil-nx",
       "version": "v1.0.1",
@@ -1006,6 +1182,8 @@
       "health": "available"
     },
     "dark-ssx-3": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 67777212,
       "repo": "sBananz/SSX3NX",
       "version": "v1.2.2",
@@ -1013,20 +1191,16 @@
       "health": "available"
     },
     "dark-metal-gear-rising-revengeance": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 65416096,
       "repo": "Spawnn-7/Mgrr-nx",
       "version": "v1.0",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-poker-smash": {
-      "bytes": 82740785,
-      "repo": "ChanseyIsTheBest/pokersmash-nx",
-      "version": "v1.0.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-return-to-castle-wolfenstein": {
+      "fileCount": 1,
       "bytes": 4277605,
       "repo": "g-brrzzn/return-to-castle-nx",
       "version": "v1.2.0",
@@ -1034,62 +1208,74 @@
       "health": "available"
     },
     "dark-nba-street-vol-2": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 66394309,
       "repo": "sBananz/STREETV2-NX",
       "version": "v1.2.5",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-harvest-moon-magical-melody": {
-      "bytes": 13207647,
-      "repo": "zxkzxx/HMMMGC-NX",
-      "version": "0.2.0",
+    "dark-poker-smash": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 82740785,
+      "repo": "ChanseyIsTheBest/pokersmash-nx",
+      "version": "v1.0.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-touhou-20-fossilized-wonders": {
+      "fileCount": 1,
       "bytes": 11168678,
       "repo": "saekaze/th20-switch",
       "version": "v1.00a-r1",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-harvest-moon-magical-melody": {
+      "fileCount": 1,
+      "bytes": 13207647,
+      "repo": "zxkzxx/HMMMGC-NX",
+      "version": "0.2.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-sonic-3d-blast": {
+      "fileCount": 1,
       "bytes": 6337497,
       "repo": "simplePsyduck/OpenSpinDrift_nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-max-payne-2-the-fall-of-max-payne": {
-      "bytes": 21938756,
-      "repo": "maafeu/MPayne2-nx",
-      "version": "v1.0.2",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-pokemon-pinball": {
-      "bytes": 525576,
-      "repo": "Niecks90/pinball-nx",
-      "version": "v0.2.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-touhou-17-wily-beast-and-weakest-creature": {
+      "fileCount": 1,
       "bytes": 9823633,
       "repo": "saekaze/th17-switch",
       "version": "v1.00b-r1",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-twisted-metal-black": {
-      "bytes": 37255068,
-      "repo": "alexyt2021es/TMB-NX",
-      "version": "1.0",
+    "dark-pokemon-pinball": {
+      "fileCount": 1,
+      "bytes": 525576,
+      "repo": "Niecks90/pinball-nx",
+      "version": "v0.2.0",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-max-payne-2-the-fall-of-max-payne": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 21938756,
+      "repo": "maafeu/MPayne2-nx",
+      "version": "v1.0.2",
       "change": "unchanged",
       "health": "available"
     },
     "dark-sonic-dream-team": {
+      "fileCount": 1,
       "bytes": 43469040,
       "repo": "Thorhax/SonicDreamTeam-NX",
       "version": "v1.10.3-r2",
@@ -1097,40 +1283,49 @@
       "health": "available"
     },
     "dark-kid-icarus-uprising": {
+      "fileCount": 1,
       "bytes": 7101993,
       "repo": "Angle-Brackets/UprisingRecompiled",
       "version": "v0.4.2",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-ridge-racer-6": {
-      "bytes": 49078910,
-      "repo": "ChanseyIsTheBest/rr6-nx",
-      "version": "v1.0.3.1",
-      "change": "unchanged",
-      "health": "available"
-    },
-    "dark-phantasy-star-online-episode-i-ii-plus": {
-      "bytes": 18881191,
-      "repo": "FurryLilManChild/PSOPlus-nx",
-      "version": "PSOplus-nx-1.2.0",
+    "dark-twisted-metal-black": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 37255068,
+      "repo": "alexyt2021es/TMB-NX",
+      "version": "1.0",
       "change": "unchanged",
       "health": "available"
     },
     "dark-far-cry-3": {
+      "fileCount": 1,
       "bytes": 83398091,
       "repo": "plv890/F-Cry3-NX",
       "version": "v1.6",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-oni": {
-      "repo": "unsupported-transceiver/oni-pc-game-on-nintendo-switch",
-      "version": "Build do repositório",
+    "dark-phantasy-star-online-episode-i-ii-plus": {
+      "fileCount": 1,
+      "bytes": 18881191,
+      "repo": "FurryLilManChild/PSOPlus-nx",
+      "version": "PSOplus-nx-1.2.0",
       "change": "unchanged",
-      "health": "monitor-only"
+      "health": "available"
+    },
+    "dark-ridge-racer-6": {
+      "installer": "available",
+      "fileCount": 1,
+      "bytes": 49078910,
+      "repo": "ChanseyIsTheBest/rr6-nx",
+      "version": "v1.0.3.1",
+      "change": "unchanged",
+      "health": "available"
     },
     "dark-demon-s-souls": {
+      "fileCount": 1,
       "bytes": 60642803,
       "repo": "plv890/dsouls-nx",
       "version": "v0.2",
@@ -1138,13 +1333,32 @@
       "health": "available"
     },
     "dark-sonic-all-stars-racing-transformed": {
+      "installer": "available",
+      "fileCount": 1,
       "bytes": 81389024,
       "repo": "ChanseyIsTheBest/sasrt-nx",
       "version": "v1.0.1",
       "change": "unchanged",
       "health": "available"
     },
+    "dark-oni": {
+      "fileCount": 1,
+      "bytes": 5762402,
+      "repo": "unsupported-transceiver/oni-pc-game-on-nintendo-switch",
+      "version": "Build do repositório",
+      "change": "unchanged",
+      "health": "available"
+    },
+    "dark-pro-evolution-soccer-6": {
+      "fileCount": 1,
+      "bytes": 77103329,
+      "repo": "alexyt2021es/PES6-NX",
+      "version": "1.0",
+      "change": "unchanged",
+      "health": "available"
+    },
     "dark-gravity-rush": {
+      "fileCount": 1,
       "bytes": 61378235,
       "repo": "Electr0Whale/nx-gravityrush",
       "version": "v1.0.0",
@@ -1152,20 +1366,15 @@
       "health": "available"
     },
     "dark-knuckles-chaotix": {
+      "fileCount": 1,
       "bytes": 22509732,
       "repo": "Thorhax/ChaotixRecompiled",
       "version": "v1.0.4",
       "change": "unchanged",
       "health": "available"
     },
-    "dark-pro-evolution-soccer-6": {
-      "bytes": 77103329,
-      "repo": "alexyt2021es/PES6-NX",
-      "version": "1.0",
-      "change": "unchanged",
-      "health": "available"
-    },
     "dark-sonic-rush": {
+      "fileCount": 1,
       "bytes": 21378637,
       "repo": "FurryLilManChild/SonicRush-nx",
       "version": "sonicrush-nx-0.5.0",
@@ -1177,13 +1386,527 @@
     "total": 163,
     "checked": 163,
     "failed": 0,
-    "updated": 0,
+    "updated": 1,
     "removed": 0
   },
   "catalog": {
+    "counter-strike-source": {
+      "steps": [
+        "Put css_nx.nro in /switch/css_nx/ and copy the three Steam installation folders to the same location. Do not use css_nx2.nro on Switch 1.",
+        "Copy APK Source Engine ARM64 libraries for lib/ and source files for files/. Use APK CS:S libclient.so and libserver.so to replace the corresponding ones.",
+        "Copy APK CS:S extras_dir.vpk for assets/. Check out the folder tree in README.",
+        "Open the Homebrew Menu in full memory mode, holding R when starting an installed game. Select the port from the list."
+      ]
+    },
+    "heroes-lore-zero": {
+      "steps": [
+        "Choose heroes_lore_zero.nro for Switch 1. Avoid the separate Switch 2 package.",
+        "Create a folder for the game under /switch/ on the microSD card and copy the NRO into it.",
+        "Open the Homebrew Menu and select the port."
+      ]
+    },
+    "heroes-lore-2": {
+      "steps": [
+        "Choose heroes_lore_2.nro for Switch 1. Avoid the separate Switch 2 package.",
+        "Create a folder for the game under /switch/ on the microSD card and copy the NRO into it.",
+        "Open the Homebrew Menu and select the port."
+      ]
+    },
+    "heroes-lore-3": {
+      "steps": [
+        "Choose heroes_lore_3.nro for Switch 1. Avoid the separate Switch 2 package.",
+        "Create a folder for the game under /switch/ on the microSD card and copy the NRO into it.",
+        "Open the Homebrew Menu and select the port."
+      ]
+    },
+    "heroes-lore-5": {
+      "steps": [
+        "Choose heroes_lore_5.nro for Switch 1. Avoid the separate Switch 2 package.",
+        "Create a folder for the game under /switch/ on the microSD card and copy the NRO into it.",
+        "Open the Homebrew Menu and select the port."
+      ]
+    },
+    "diablo": {
+      "steps": [
+        "Create /switch/devilutionx/ and place devilutionx-switch.nro in this folder.",
+        "Place DIABDAT.MPQ from your own Diablo installation in the same folder as the NRO. Hellfire requires additional MPQ files.",
+        "Open the Homebrew Menu in full memory mode, holding R when starting an installed game. Select the port from the list."
+      ]
+    },
+    "openttd": {
+      "steps": [
+        "Extract the ZIP and copy the openttd folder into /switch/ on the microSD card. Keep its subfolders intact.",
+        "Open the Homebrew Menu and select the port."
+      ],
+      "original": "The Switch package includes the free base resources needed to start a game."
+    },
+    "tomb-raider": {
+      "steps": [
+        "Extract OpenLara.nro and OpenLara.nacp to /switch/OpenLara/.",
+        "Copy the data from your own game to that folder. For Steam or GOG, check the edition-specific DATA and FMV instructions in the linked installation guide.",
+        "Select OpenLara in the Homebrew Menu."
+      ]
+    },
+    "sonic-robo-blast-2": {
+      "steps": [
+        "Extract the full SRB2 Switch ZIP to the root of the microSD card.",
+        "Open the Homebrew Menu in full memory mode, holding R when starting an installed game. Select the port from the list."
+      ],
+      "original": "Use the full Switch ZIP. It includes the game data."
+    },
+    "zelda-phantom-hourglass": {
+      "steps": [
+        "Copy ph-recomp.nro to /switch/ph-recomp/.",
+        "Put your American game file on /switch/ph-recomp/rom/ with the name azee.nds.",
+        "Open through the Phantom Hourglass shortcut, according to the notes in this version.",
+        "These steps apply to the standalone v0.2.0 NRO. The newer combined Phantom Tracks ZIP has a different layout."
+      ]
+    },
+    "zelda-ocarina-of-time": {
+      "steps": [
+        "Use the PC release linked in the Switch README and select a supported copy of Ocarina of Time to generate oot.o2r.",
+        "Extract the Switch package into the microSD. Place oot.o2r in /switch/soh/ next to soh.nro and soh.o2r.",
+        "Open the Homebrew Menu in full memory mode, holding R when starting an installed game. Select the port from the list."
+      ]
+    },
+    "dark-wwe-smackdown-here-comes-the-pain": {
+      "steps": [
+        "Open the author's web installer and select the European disc image (SLES-52036).",
+        "Build the Switch package and extract it to the root of your microSD card.",
+        "Keep the generated folder layout and open the port using the project launch instructions."
+      ]
+    },
+    "dark-dragon-ball-z-burst-limit": {
+      "steps": [
+        "Download the Switch release and locate dbzbl-nx.nro. On a PC, open the linked installer in Chrome or Edge.",
+        "Select both your Xbox 360 ISO and dbzbl-nx.nro. Let the installer check the image and write switch/dbzbl-nx/ to the SD card.",
+        "For manual setup, follow the README for the game_root/ folder and dbzbl-nx.nro. Follow the author's launch instructions."
+      ]
+    },
+    "dark-mega-man-w": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/Mega Man W/",
+        "Place the PCK next to the NRO. Preserve the release support files.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-road-rash-jailbreak": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/rrj/",
+        "Place the image next to rrj.nro or select it by the port file browser.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-wwe-all-stars": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/wwenx/",
+        "Copy the extracted disk and the TU2 to the game and update subfolders described by the author.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ],
+      "original": "Your Xbox 360 WWE All Stars disc and the corresponding Title Update 2."
+    },
+    "dark-bully-anniversary-edition": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/bully/",
+        "Copy libGame.so with the name libBully.so, libc++_shared.so and APK asset/ folder, according to the README structure.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-warhammer-40-000-space-marine": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/spacemarine-nx/",
+        "Copy the contents extracted from the disk to game/ and the TU4 to update/.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-el-chavo-kart": {
+      "original": "Your copy extracted from El Chavo Kart for Xbox 360."
+    },
+    "dark-the-sims": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/vitasim/",
+        "Copy game data directories to VitaSim folder. Documentation lists the necessary directories.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ],
+      "original": "A complete PC edition of The Sims, including all expansions. See the project list for supported releases."
+    },
+    "dark-spider-man-edge-of-time": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/edge-of-time-nx/",
+        "Put Default.xex, Data/ and video/ directly into game_root/.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-crash-bash": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/crashbash-nx/",
+        "Add your CUE/BIN, BIN or ISO image next to the port. CRASHBSH.DAT from your disk is also accepted.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ],
+      "original": "Your American copy of Crash Bash for PS1, SCUS-94570."
+    },
+    "dark-quadropus-rampage": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/quadropusrampage_nx/",
+        "Place the APK next to the NRO and use the 32-bit shortcut specified by the author.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ],
+      "original": "Your APK ARMv7 of Quadrupus Rampage, versionCode 100000028."
+    },
+    "dark-watch-dogs": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/watchdogs-nx/",
+        "Copy the extracted installation for disc1/ and the game disk for disc2/. Preserve the Update/ folder provided in the release.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-world-of-demons": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/wod_nx/",
+        "Prepare the folder with the script stage_sd.ps1 or follow the author's manual extraction tree.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-gambonanza": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/gambonanza/",
+        "Rename your APK to game.apk and place it next to the NRO.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-miside": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/miside_nx/",
+        "Extract the five ARM64 libraries listed in README into the port folder and maintain the folder structure assets/.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ],
+      "original": "Your Android APK compatible from MiSide."
+    },
+    "dark-need-for-speed-most-wanted-2012": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/NFSMostWanted2012/",
+        "Place APK and OBB or XAPK intact in game/.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ],
+      "original": "Your APK and OBB Android version 1.3.128, or the equivalent XAPK."
+    },
+    "dark-castlevania-the-adventure-rebirth": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/CastlevaniaNX/",
+        "Place the WAD next to castlevania.nro. The first startup prepares the data."
+      ]
+    },
+    "dark-metal-gear-solid-v-the-phantom-pain": {
+      "steps": [
+        "Open the project installer. Select both Xbox 360 discs together so it can identify them.",
+        "Extract the generated ZIP to the root of the microSD card. Keep the folder layout and use the documented launch method."
+      ]
+    },
+    "dark-kung-fu-chaos": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/kungfuchaos/",
+        "Use ISO with the port importer itself or put the extracted files into game/. Check the memory mode required in README.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ],
+      "original": "Your ISO compatible with Kung Fu Chaos or content extracted from the Xbox disk."
+    },
+    "dark-crash-team-racing": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/ctr-nx/",
+        "Add your disk image to the folder tree in the author's README.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-yu-gi-oh-forbidden-memories": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/yugiohfmr-nx/",
+        "Place the BIN image of your disk in the game/ subfolder.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-gangstar-west-coast-hustle": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/gangstarwch_nx/",
+        "Place APK and gameloft/games/gangstar folder next to NRO. Open by Sphaira in 32-bit NRO compatible mode."
+      ]
+    },
+    "dark-diablo-hellfire": {
+      "original": "Your Diablo installation with DIABDAT.MPQ and Hellfire expansion."
+    },
+    "dark-kane-lynch-dead-men": {
+      "original": "Your Kane & Lynch disc: Dead Men for Xbox 360 and the Title Update indicated by the author."
+    },
+    "dark-secret-of-evermore": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/SecretOfEvermore/",
+        "Put the image of your game next to the executable with the name specified by the project.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-to-heart": {
+      "original": "Your PC edition of To Heart (1997) in CUE and BIN."
+    },
+    "dark-angry-birds-rio": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/abrio_nx/",
+        "Place the APK next to the NRO and open as indicated in the README."
+      ],
+      "original": "Your APK compatible Angry Birds Rio for Android."
+    },
+    "dark-angry-birds-seasons": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/abseasons_nx/",
+        "Place the APK next to the NRO and open as indicated in the README."
+      ],
+      "original": "Your APK compatible Angry Birds Seasons for Android."
+    },
+    "dark-angry-birds-star-wars": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/abstarwars_nx/",
+        "Place the APK next to the NRO and open as indicated in the README."
+      ],
+      "original": "Your APK compatible Angry Birds Star Wars for Android."
+    },
+    "dark-rainbow-six-shadow-vanguard": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/rainbowsix_shadow_vanguard_nx/",
+        "Put APK and gameloft/games/GloftR6HP next to the port and use the 32-bit boot described in README."
+      ],
+      "original": "Your APK Xperia Play version 1.1.6 and the corresponding data."
+    },
+    "dark-colin-mcrae-rally-2-0": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/opencmr2/",
+        "Copy Game, FrontEnd, Sounds, CountrySpecific and SetupRep to Data/. Preserve Configuration/ release.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ],
+      "original": "Your original installation of Colin McRae Rally 2.0 for PC."
+    },
+    "dark-rainbow-six-vegas": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/r6v-nx/",
+        "Put the contents extracted from the disk in the game/ subfolder.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-rainbow-six-vegas-2": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/rsv2-nx/",
+        "Put default.xex, Engine/ and KellerGame/ into game/ inside this folder.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-magic-the-gathering-duels-of-the-planeswalkers-2015": {
+      "original": "Your compatible edition of Magic 2015 for PC and local data specified by the author."
+    },
+    "dark-magic-the-gathering-duels-of-the-planeswalkers-2014": {
+      "original": "Your compatible edition of Magic 2014 for PC and the files indicated in the guide."
+    },
+    "dark-scooby-doo-night-of-100-frights": {
+      "steps": [
+        "Extract the package and run install.py with Python 3.11 or later.",
+        "Select your ISO and the target card when prompted. Let the installer create the game directory.",
+        "Launch from the Homebrew Menu in full application mode."
+      ],
+      "original": "Your American ISO of Scooby-Doo! Night of 100 Frights, SLUS-203.49, and about 3 GB free."
+    },
+    "dark-sonic-pocket-adventure": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/sonic-pocket-redux/",
+        "Give the image the sonic.ngc name and leave it next to the NRO.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-adventure-time-card-wars-kingdom": {
+      "original": "Your Android APK from Card Wars Kingdom and the additional components listed by the project."
+    },
+    "dark-dungeon-defenders": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/dundef/",
+        "Put default.xex and UDKGame/ into game/. Preserve the update/ tree and default.xexp position indicated by the author.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-n-o-v-a-near-orbit-vanguard-alliance": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/nova_nx/",
+        "Place APK and gameloft/games/nova next to NRO. Use the 32-bit boot path described in README."
+      ]
+    },
+    "dark-hero-of-sparta": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/heroofsparta_nx/",
+        "Place the APK and gameloft folder with the data next to the NRO. Open by Sphaira in NRO 32-bit compatible mode."
+      ]
+    },
+    "dark-call-of-duty-modern-warfare-3": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/mw3-nx/",
+        "Put disk data into game/ and TU24 in Update/. See README to choose campaign or multiplayer startup."
+      ],
+      "original": "Your USA/Europe copy of Modern Warfare 3 for Xbox 360 and Title Update 24."
+    },
+    "dark-wwe-2k14": {
+      "original": "Your WWE 2K14 USA/Europe disc, Media ID 0D94D1D2."
+    },
+    "dark-devil-may-cry-4-refrain": {
+      "original": "Your compatible edition for iOS 1.05.01 in IPA format."
+    },
+    "dark-zombieville-usa": {
+      "original": "Your APK Android 1.1 from Zombieville USA and about 120 MB free."
+    },
+    "dark-ftl-faster-than-light": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/wormhole/",
+        "Put ftl.dat next to the NRO and open in full memory."
+      ]
+    },
+    "dark-import-tuner-challenge": {
+      "steps": [
+        "Open the author's installer, select the files from your own copy, and build the package.",
+        "Generate itc-nx.zip with the shaders. The NRO alone is not enough.",
+        "Extract the ZIP to the SD root and follow the project launch instructions."
+      ]
+    },
+    "dark-pivvot": {
+      "original": "Your Android APK compatible from Pivvot."
+    },
+    "dark-modern-combat-sandstorm": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/mc1_nx/",
+        "Place APK and gameloft/games/sandstorm next to the port. Follow the 32-bit boot statement."
+      ],
+      "original": "Your APK version Xperia Play 3.4.2 and the corresponding data from Modern Combat: Sandstorm."
+    },
+    "dark-dungeon-hunter-2": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/dungeonhunter2_nx/",
+        "Place APK and data next to the port. Use Sphaira in NRO 32-bit compatible mode."
+      ]
+    },
+    "dark-dungeon-hunter": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/dungeonhunter_nx/",
+        "Place APK and data next to the port. Use Sphaira in NRO 32-bit compatible mode."
+      ]
+    },
+    "dark-modern-combat-2-black-pegasus": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/mc2bp_nx/",
+        "Add the APK and the game data tree to the port folder and follow the documented startup mode."
+      ],
+      "original": "Your Android edition of Modern Combat 2 compatible with README and the data that follows the game."
+    },
+    "dark-sleeping-dogs": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/Sleeping_Dogs-nx/",
+        "Put the extracted data into game/ and update to update/.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-call-of-duty-advanced-warfare": {
+      "steps": [
+        "Use the preparation tool described in README and provide the game disk and installation disk.",
+        "Copy the generated files to the card root, preserving the port folder.",
+        "Launch aw-nx.nro using the Switch 1 instructions. The aw-nx2 folder and runtime are for Switch 2."
+      ],
+      "original": "Your own Xbox 360 game and installation discs. Use the Switch 1 runtime, not the separate aw-nx2 build."
+    },
+    "dark-fable-ii": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/fable2-nx/",
+        "Extract ISO on Windows and copy the content of the game according to the author's folder tree.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-gangstar-miami-vindication": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/gangstarmiami_nx/",
+        "Put APK and data with the NRO and open by Sphaira in 32-bit NRO compatible mode."
+      ]
+    },
+    "dark-james-cameron-s-avatar": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/avatar_nx/",
+        "Place APK and data with the NRO and open by Sphaira in NRO 32-bit compatible mode."
+      ],
+      "original": "Your APK Android 1.0.2 by James Cameron’s Avatar and the data folder."
+    },
+    "dark-x-men-origins-wolverine-uncaged-edition": {
+      "original": "Your X-Men Origins ISO: Wolverine Uncaged Edition (USA/Europe) for Xbox 360 without Title Update."
+    },
+    "dark-metal-gear-rising-revengeance": {
+      "original": "Your USA/Europe disc for Xbox 360 and corresponding Title Update 4."
+    },
+    "dark-dmc-devil-may-cry": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/dmc_devil/",
+        "Place default.xex, Binaries/ and DevilGame/ into game/. Put TU1 in the Update/ folder.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-nba-street-vol-2": {
+      "original": "Your European edition PAL of NBA Street Vol. 2 for Xbox original."
+    },
+    "dark-harvest-moon-magical-melody": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/hmmmgc-nx/",
+        "Place the image next to the port or use a game/ folder containing sys/ and files/.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ]
+    },
+    "dark-sonic-dream-team": {
+      "original": "Your APK compatible with the project and game files listed in README."
+    },
+    "dark-kid-icarus-uprising": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/uprisingnx/",
+        "Put your game file in the rom/ subfolder and open from the Homebrew Menu."
+      ],
+      "original": "Your compatible American, European or Japanese edition of Kid Icarus: Uprising."
+    },
+    "dark-twisted-metal-black": {
+      "original": "Your original ISO of Twisted Metal: Black in the American edition accepted by the preparer."
+    },
+    "dark-far-cry-3": {
+      "steps": [
+        "Extract the archive, preserving the folder structure under /switch/fc3-nx/",
+        "Put ISO and the TU5 package next to fc3.nro. Edit and update need to match.",
+        "Open the Homebrew Menu in full-memory mode and select the port."
+      ],
+      "original": "Your ISO and Title Update 5 original edition with Media ID 003B8D49."
+    },
+    "dark-demon-s-souls": {
+      "steps": [
+        "Extract DSouls-NX-0.2.zip to the SD root. Check for switch/des-nx/des-game.nro.",
+        "Follow INSTALL.md to prepare your own game data. Copy PS3_GAME and, if present, PS3_DISC.SFB to switch/des-nx/game/. Preserve all subfolders.",
+        "Use full application mode. The author tested a four-core Sphaira forwarder. Other setups remain unverified."
+      ],
+      "original": "European PS3 disc BLES00932. This preview was tested on a limited setup. Prepare the data on Windows with Git and Python 3.11 or later."
+    },
+    "dark-gravity-rush": {
+      "original": "Your compatible Gravity Rush edition, PS Vita's own data and firmware and at least 2 free GB on the card."
+    },
+    "dark-pro-evolution-soccer-6": {
+      "original": "Your European ISO of Pro Evolution Soccer 6 for PSP, ULES00476."
+    },
+    "dark-sonic-rush": {
+      "steps": [
+        "Copy the switch folder from the ZIP to the root of the microSD card.",
+        "Put your USA revision 0 Sonic Rush ROM in /switch/sonicrush-nx/.",
+        "Hold R while starting an installed game to enter the Homebrew Menu in application mode, then select Sonic Rush."
+      ],
+      "original": "Your own USA Nintendo DS cartridge dump of Sonic Rush, revision 0."
+    },
     "ace-combat-6": {
       "description": "Fly over Emmeria in Ace Combat 6. Intercept enemy aircraft, escort allies and support troops on the ground.",
-      "original": "A US Xbox 360 copy and Title Update 2 for your disc's Media ID. DLC is optional."
+      "original": "A US Xbox 360 copy and Title Update 2 for your disc's Media ID. DLC is optional.",
+      "steps": [
+        "Use the web installer only. Do not download the release payload. Select your ISO and the Title Update 2 matching the displayed Media ID.",
+        "Select Start building. Keep the tab open, then choose Save as zip when the build finishes.",
+        "Extract the ZIP to the root of the microSD card. Check that ac6.nro is in /switch/gracemeria-nx/.",
+        "In Sphaira, create a shortcut with a 39-bit address space and four CPU cores. Launch it from the HOME Menu."
+      ]
     }
   }
 }
