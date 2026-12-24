@@ -23,7 +23,8 @@ function candidate(port, releases, previous, baselineCheck=false) {
     const file = match[0].name;
     // Tagged README explicitly documents Switch 1 and this exact NRO.
     const reviewed=port.repo==="cellux1002/TDU-nx" && r.version==="v0.2.2" && file==="tdu-nx.nro" && match[0].assetId===929715568;
-    if(/(?:not|never) (?:for you to )?download|unsupported on switch 1|switch 1 (?:is )?(?:untested|incompatible)|not tested on switch 1/i.test(r.description))return false;
+    const evidence=[r.description,...r.assets.filter(a=>a.name===file).map(a=>a.label)].join(" ");
+    if(/(?:not|never) (?:for you to )?download|unsupported on switch 1|switch 1 (?:is )?(?:untested|incompatible)|not tested on switch 1|(?:not|never|no|unsupported|untested|except|excluding|incompatible)\b.{0,32}\b(?:switch[ -]?1|erista|mariko)|(?:switch[ -]?1|erista|mariko)\b.{0,24}\b(?:not supported|not compatible|unsupported|untested|incompatible|does not work)/i.test(evidence))return false;
     const proof = reviewed || /switch[ _-]?1(?![0-9]|[.]\d)|erista|mariko/i.test(file+" "+(match[0].label||"")) || /\b(?:original switch|switch[ -]?1(?![.]\d)|erista|mariko)\b/i.test(r.description);
     return proof && !other.test(file) && packageAssets(port).every(pkg =>
       r.assets.filter(a => a.name === assetForVersion(port,pkg.name,r.version)).length === 1 &&
@@ -58,6 +59,7 @@ async function availability(urls, request, sizes){
   return checks.length && checks.every(s=>s==="available") ? "available":"unknown";
 }
 function baseline(p){
+  if(p.monitorOnly&&!p.downloadUrl)return [];
   const base="https://github.com/"+p.repo+"/releases/download/"+p.version+"/";
   return [p.downloadUrl || base+p.asset,...(p.additionalDownloads||[]).map(a=>a.url),
     ...(p.setupAsset?[base+p.setupAsset]:[])];

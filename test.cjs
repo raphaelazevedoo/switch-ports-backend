@@ -93,3 +93,12 @@ test("negative or ambiguous generation evidence is insufficient",async()=>{
   assert.equal((await scan([port],null,fake({...release,body}))).report.updated,0);
  }
 });
+test("installer-only listings have no binary",async()=>{
+ const p=ports.find(x=>x.monitorOnly&&!x.downloadUrl);
+ const result=await scan([p],null,fake());
+ assert.equal(result.status[p.id].fileCount,0);
+});
+test("negative first-generation labels override a matching release",async()=>{
+ const r={...release,assets:[{...asset,label:"Not compatible with Switch 1"}]};
+ assert.equal((await scan([port],null,fake(r))).report.updated,0);
+});
